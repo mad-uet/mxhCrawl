@@ -1,0 +1,470 @@
+{
+  "snapshot": "574973273e89df1612a537a778ec2c502b27293addd3a180aea7498cb3dc3118",
+  "graph_counts": [
+    {
+      "snapshot": "574973273e89df1612a537a778ec2c502b27293addd3a180aea7498cb3dc3118",
+      "person_count": 1513,
+      "agency_count": 515,
+      "unclassified_agency_count": 0,
+      "node_count": 2028,
+      "edge_count": 65711,
+      "relationships": [
+        {
+          "kind": "GIU_CHUC_TAI",
+          "count": 2988
+        },
+        {
+          "kind": "KE_NHIEM",
+          "count": 371
+        },
+        {
+          "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+          "count": 62294
+        },
+        {
+          "kind": "CHUYEN_CONG_TAC",
+          "count": 13
+        },
+        {
+          "kind": "TRUC_THUOC",
+          "count": 2
+        },
+        {
+          "kind": "KE_THUA_TO_CHUC",
+          "count": 13
+        },
+        {
+          "kind": "BO_NHIEM",
+          "count": 7
+        },
+        {
+          "kind": "BAU",
+          "count": 7
+        },
+        {
+          "kind": "PHE_CHUAN",
+          "count": 7
+        },
+        {
+          "kind": "MIEN_NHIEM",
+          "count": 9
+        }
+      ],
+      "meets_node_minimum": true,
+      "meets_edge_minimum": true,
+      "has_all_relationship_types": true
+    }
+  ],
+  "transfer_pair_counts": [
+    {
+      "from_agency_id": "noi-bo:ban nội chính trung ương",
+      "from_agency": "Ban Nội chính Trung ương",
+      "to_agency_id": "noi-bo:tỉnh ủy nam định",
+      "to_agency": "Tỉnh ủy Nam Định",
+      "transfer_count": 1,
+      "person_count": 1
+    },
+    {
+      "from_agency_id": "noi-bo:ban tổ chức tỉnh ủy an giang",
+      "from_agency": "Ban Tổ chức Tỉnh ủy An Giang",
+      "to_agency_id": "noi-bo:sở nông nghiệp tỉnh an giang",
+      "to_agency": "Sở Nông nghiệp tỉnh An Giang",
+      "transfer_count": 1,
+      "person_count": 1
+    },
+    {
+      "from_agency_id": "noi-bo:thành ủy cần thơ",
+      "from_agency": "Thành ủy Cần Thơ",
+      "to_agency_id": "noi-bo:ban nội chính trung ương",
+      "to_agency": "Ban Nội chính Trung ương",
+      "transfer_count": 1,
+      "person_count": 1
+    },
+    {
+      "from_agency_id": "noi-bo:tỉnh ủy gia lai",
+      "from_agency": "Tỉnh ủy Gia Lai",
+      "to_agency_id": "noi-bo:tỉnh ủy kon tum",
+      "to_agency": "Tỉnh ủy Kon Tum",
+      "transfer_count": 1,
+      "person_count": 1
+    },
+    {
+      "from_agency_id": "noi-bo:tỉnh ủy hà giang",
+      "from_agency": "Tỉnh ủy Hà Giang",
+      "to_agency_id": "noi-bo:ban kinh tế trung ương",
+      "to_agency": "Ban Kinh tế Trung ương",
+      "transfer_count": 1,
+      "person_count": 1
+    },
+    {
+      "from_agency_id": "noi-bo:tỉnh ủy hậu giang",
+      "from_agency": "Tỉnh ủy Hậu Giang",
+      "to_agency_id": "noi-bo:tỉnh ủy khánh hòa",
+      "to_agency": "Tỉnh ủy Khánh Hòa",
+      "transfer_count": 1,
+      "person_count": 1
+    },
+    {
+      "from_agency_id": "noi-bo:tỉnh ủy nghệ an",
+      "from_agency": "Tỉnh ủy Nghệ An",
+      "to_agency_id": "noi-bo:ban nội chính trung ương",
+      "to_agency": "Ban Nội chính Trung ương",
+      "transfer_count": 1,
+      "person_count": 1
+    },
+    {
+      "from_agency_id": "noi-bo:tỉnh ủy phú yên",
+      "from_agency": "Tỉnh ủy Phú Yên",
+      "to_agency_id": "noi-bo:ủy ban kiểm tra trung ương",
+      "to_agency": "Ủy ban Kiểm tra Trung ương",
+      "transfer_count": 1,
+      "person_count": 1
+    },
+    {
+      "from_agency_id": "noi-bo:tỉnh ủy quảng bình",
+      "from_agency": "Tỉnh ủy Quảng Bình",
+      "to_agency_id": "noi-bo:ban tổ chức trung ương",
+      "to_agency": "Ban Tổ chức Trung ương",
+      "transfer_count": 1,
+      "person_count": 1
+    },
+    {
+      "from_agency_id": "noi-bo:tỉnh ủy thái bình",
+      "from_agency": "Tỉnh ủy Thái Bình",
+      "to_agency_id": "noi-bo:ban tuyên giáo trung ương",
+      "to_agency": "Ban Tuyên giáo Trung ương",
+      "transfer_count": 1,
+      "person_count": 1
+    },
+    {
+      "from_agency_id": "noi-bo:tỉnh ủy vĩnh long",
+      "from_agency": "Tỉnh ủy Vĩnh Long",
+      "to_agency_id": "noi-bo:ban nội chính trung ương",
+      "to_agency": "Ban Nội chính Trung ương",
+      "transfer_count": 1,
+      "person_count": 1
+    },
+    {
+      "from_agency_id": "noi-bo:ủy ban kiểm tra trung ương",
+      "from_agency": "Ủy ban Kiểm tra Trung ương",
+      "to_agency_id": "noi-bo:tỉnh ủy phú yên",
+      "to_agency": "Tỉnh ủy Phú Yên",
+      "transfer_count": 1,
+      "person_count": 1
+    },
+    {
+      "from_agency_id": "noi-bo:ủy ban văn hóa, giáo dục, thanh niên, thiếu niên và nhi đồng của quốc hội",
+      "from_agency": "Ủy ban Văn hóa, Giáo dục, Thanh niên, Thiếu niên và Nhi đồng của Quốc hội",
+      "to_agency_id": "noi-bo:ban dân vận trung ương",
+      "to_agency": "Ban Dân vận Trung ương",
+      "transfer_count": 1,
+      "person_count": 1
+    }
+  ],
+  "transfer_yearly_counts": [
+    {
+      "transfer_count": 13,
+      "person_count": 11,
+      "known_year_count": 13,
+      "unknown_year_count": 0,
+      "year_coverage": 1.0,
+      "by_year": [
+        {
+          "transfer_count": 1,
+          "year": 1988
+        },
+        {
+          "transfer_count": 1,
+          "year": 2013
+        },
+        {
+          "transfer_count": 1,
+          "year": 2014
+        },
+        {
+          "transfer_count": 1,
+          "year": 2017
+        },
+        {
+          "transfer_count": 1,
+          "year": 2018
+        },
+        {
+          "transfer_count": 1,
+          "year": 2019
+        },
+        {
+          "transfer_count": 3,
+          "year": 2020
+        },
+        {
+          "transfer_count": 2,
+          "year": 2021
+        },
+        {
+          "transfer_count": 1,
+          "year": 2024
+        },
+        {
+          "transfer_count": 1,
+          "year": 2025
+        }
+      ]
+    }
+  ],
+  "transfers": [
+    {
+      "transfer_id": "Q49055632:1988:noi-bo:ban tổ chức tỉnh ủy an giang:noi-bo:sở nông nghiệp tỉnh an giang",
+      "person_id": "Q49055632",
+      "person": "Nguyễn Minh Nhị",
+      "from_agency_id": "noi-bo:ban tổ chức tỉnh ủy an giang",
+      "from_agency": "Ban Tổ chức Tỉnh ủy An Giang",
+      "to_agency_id": "noi-bo:sở nông nghiệp tỉnh an giang",
+      "to_agency": "Sở Nông nghiệp tỉnh An Giang",
+      "date": "1988",
+      "time_note": null,
+      "evidence": [
+        {
+          "page_id": 10718520,
+          "excerpt": "Năm 1988, 42 tuổi, ông được chuyển công tác từ Phó Trưởng ban Tổ chức Tỉnh ủy An Giang sang làm Giám đốc Sở Nông nghiệp tỉnh An Giang. Lúc này ông là lãnh đạo trẻ nhất tỉnh.",
+          "url": "https://vi.wikipedia.org/w/index.php?oldid=74989598",
+          "revision_id": 74989598
+        }
+      ]
+    },
+    {
+      "transfer_id": "phan-dinh-trac-2013-02-20",
+      "person_id": "Q10805156",
+      "person": "Phan Đình Trạc",
+      "from_agency_id": "noi-bo:tỉnh ủy nghệ an",
+      "from_agency": "Tỉnh ủy Nghệ An",
+      "to_agency_id": "noi-bo:ban nội chính trung ương",
+      "to_agency": "Ban Nội chính Trung ương",
+      "date": "2013-02-20",
+      "time_note": null,
+      "evidence": [
+        {
+          "page_id": 1463498,
+          "excerpt": "Ngày [[20 tháng 2]] năm [[2013]], ông thôi giữ chức Bí thư Tỉnh ủy Nghệ An và được [[Bộ Chính trị Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam|Bộ Chính trị]] điều động làm Phó Trưởng [[ban Nội chính Trung ương]].",
+          "url": "https://vi.wikipedia.org/w/index.php?oldid=75748473",
+          "revision_id": 75748473
+        }
+      ]
+    },
+    {
+      "transfer_id": "hoang-van-tra-2014-03",
+      "person_id": "Q47506351",
+      "person": "Hoàng Văn Trà",
+      "from_agency_id": "noi-bo:ủy ban kiểm tra trung ương",
+      "from_agency": "Ủy ban Kiểm tra Trung ương",
+      "to_agency_id": "noi-bo:tỉnh ủy phú yên",
+      "to_agency": "Tỉnh ủy Phú Yên",
+      "date": "2014-03",
+      "time_note": null,
+      "evidence": [
+        {
+          "page_id": 3702527,
+          "excerpt": "Tháng 3 năm 2014, Hoàng Văn Trà được [[Ban Bí thư Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam]] quyết định luân chuyển, phân công từ ủy viên Ủy ban Kiểm tra Trung ương về tham gia Ban Chấp hành Đảng bộ tỉnh Phú Yên nhiệm kỳ 2010-2015 và giữ chức Phó Bí thư Tỉnh ủy.",
+          "url": "https://vi.wikipedia.org/w/index.php?oldid=75747528",
+          "revision_id": 75747528
+        }
+      ]
+    },
+    {
+      "transfer_id": "pham-gia-tuc-2017-12",
+      "person_id": "Q105149971",
+      "person": "Phạm Gia Túc",
+      "from_agency_id": "noi-bo:thành ủy cần thơ",
+      "from_agency": "Thành ủy Cần Thơ",
+      "to_agency_id": "noi-bo:ban nội chính trung ương",
+      "to_agency": "Ban Nội chính Trung ương",
+      "date": "2017-12",
+      "time_note": null,
+      "evidence": [
+        {
+          "page_id": 19547607,
+          "excerpt": "Tháng 12 năm 2017, Bộ Chính trị quyết định điều động Phạm Gia Túc về công tác ở Trung ương. Ông thôi chức vụ ở Ban thường vụ, Ban Chấp hành đảng bộ Thành phố, miễn nhiệm vị trí Phó Bí thư Thành ủy Cần Thơ, được bổ nhiệm làm Phó Trưởng [[Ban Nội chính Trung ương Đảng Cộng sản Việt Nam]]. Giai đoạn 2017 – 2020, ông công tác hỗ trợ Trưởng Ban Nội chính [[Phan Đình Trạc]].",
+          "url": "https://vi.wikipedia.org/w/index.php?oldid=75790863",
+          "revision_id": 75790863
+        }
+      ]
+    },
+    {
+      "transfer_id": "hoang-van-tra-2018-08-07",
+      "person_id": "Q47506351",
+      "person": "Hoàng Văn Trà",
+      "from_agency_id": "noi-bo:tỉnh ủy phú yên",
+      "from_agency": "Tỉnh ủy Phú Yên",
+      "to_agency_id": "noi-bo:ủy ban kiểm tra trung ương",
+      "to_agency": "Ủy ban Kiểm tra Trung ương",
+      "date": "2018-08-07",
+      "time_note": null,
+      "evidence": [
+        {
+          "page_id": 3702527,
+          "excerpt": "Ngày 7 tháng 8 năm 2018, Hoàng Văn Trà, Phó bí thư Tỉnh ủy, Chủ tịch UBND tỉnh Phú Yên, Trưởng đoàn Đại biểu Quốc hội khóa XIV tỉnh Phú Yên, nhận quyết định thôi giữ chức vụ Phó Bí thư Tỉnh ủy Phú Yên nhiệm kỳ 2015 - 2020, nhận quyết định điều động làm Uỷ viên [[Ủy ban Kiểm tra Trung ương Đảng Cộng sản Việt Nam]] khóa 12.",
+          "url": "https://vi.wikipedia.org/w/index.php?oldid=75747528",
+          "revision_id": 75747528
+        }
+      ]
+    },
+    {
+      "transfer_id": "trieu-tai-vinh-2019-07-02",
+      "person_id": "Q24957810",
+      "person": "Triệu Tài Vinh",
+      "from_agency_id": "noi-bo:tỉnh ủy hà giang",
+      "from_agency": "Tỉnh ủy Hà Giang",
+      "to_agency_id": "noi-bo:ban kinh tế trung ương",
+      "to_agency": "Ban Kinh tế Trung ương",
+      "date": "2019-07-02",
+      "time_note": null,
+      "evidence": [
+        {
+          "page_id": 3280811,
+          "excerpt": "Ngày 2.7.2019, Triệu Tài Vinh thôi tham gia BCH, Ban Thường vụ và thôi giữ chức Bí thư Tỉnh ủy Hà Giang nhiệm kỳ 2015-2020; và được điều động, bổ nhiệm giữ chức [[Ban Kinh tế Trung ương Đảng Cộng sản Việt Nam|Phó Trưởng ban Kinh tế Trung ương]].",
+          "url": "https://vi.wikipedia.org/w/index.php?oldid=75748971",
+          "revision_id": 75748971
+        }
+      ]
+    },
+    {
+      "transfer_id": "nguyen-hong-dien-2020-05-07",
+      "person_id": "Q24953723",
+      "person": "Nguyễn Hồng Diên",
+      "from_agency_id": "noi-bo:tỉnh ủy thái bình",
+      "from_agency": "Tỉnh ủy Thái Bình",
+      "to_agency_id": "noi-bo:ban tuyên giáo trung ương",
+      "to_agency": "Ban Tuyên giáo Trung ương",
+      "date": "2020-05-07",
+      "time_note": null,
+      "evidence": [
+        {
+          "page_id": 807209,
+          "excerpt": "Ngày 07 tháng 5 năm 2020, theo quyết định của Bộ Chính trị, ông Nguyễn Hồng Diên, Ủy viên Trung ương Đảng thôi tham gia Ban Chấp hành, Ban Thường vụ, thôi giữ chức Bí thư Tỉnh ủy Thái Bình để giữ chức Phó Trưởng Ban Tuyên giáo Trung ương.",
+          "url": "https://vi.wikipedia.org/w/index.php?oldid=75715899",
+          "revision_id": 75715899
+        }
+      ]
+    },
+    {
+      "transfer_id": "duong-van-trang-2020-05-31",
+      "person_id": "Q10757633",
+      "person": "Dương Văn Trang",
+      "from_agency_id": "noi-bo:tỉnh ủy gia lai",
+      "from_agency": "Tỉnh ủy Gia Lai",
+      "to_agency_id": "noi-bo:tỉnh ủy kon tum",
+      "to_agency": "Tỉnh ủy Kon Tum",
+      "date": "2020-05-31",
+      "time_note": null,
+      "evidence": [
+        {
+          "page_id": 1465089,
+          "excerpt": "Ngày 31 tháng 5 năm 2020, Bộ Chính trị điều động, phân công ông Dương Văn Trang, Ủy viên Trung ương Đảng, Bí thư Tỉnh ủy, Chủ tịch HĐND tỉnh Gia Lai, thôi tham gia Ban Chấp hành, Ban Thường vụ và thôi giữ chức Bí thư Tỉnh ủy Gia Lai, chỉ định tham gia Ban Chấp hành, Ban Thường vụ, giữ chức Bí thư Tỉnh ủy Kon Tum, nhiệm kỳ 2015-2020.",
+          "url": "https://vi.wikipedia.org/w/index.php?oldid=75822136",
+          "revision_id": 75822136
+        }
+      ]
+    },
+    {
+      "transfer_id": "hoang-dang-quang-2020-07-22",
+      "person_id": "Q10769151",
+      "person": "Hoàng Đăng Quang",
+      "from_agency_id": "noi-bo:tỉnh ủy quảng bình",
+      "from_agency": "Tỉnh ủy Quảng Bình",
+      "to_agency_id": "noi-bo:ban tổ chức trung ương",
+      "to_agency": "Ban Tổ chức Trung ương",
+      "date": "2020-07-22",
+      "time_note": null,
+      "evidence": [
+        {
+          "page_id": 1463408,
+          "excerpt": "Ngày 22 tháng 7 năm 2020, ông được Bộ Chính trị cho thôi tham gia Ban chấp hành, Ban Thường vụ, thôi giữ chức Bí thư Tỉnh ủy Quảng Bình (nhiệm kỳ 2015 - 2020). Đồng thời điều động, phân công giữ chức Phó Trưởng Ban Tổ chức Trung ương.",
+          "url": "https://vi.wikipedia.org/w/index.php?oldid=75747494",
+          "revision_id": 75747494
+        }
+      ]
+    },
+    {
+      "transfer_id": "pham-gia-tuc-2021-05-06",
+      "person_id": "Q105149971",
+      "person": "Phạm Gia Túc",
+      "from_agency_id": "noi-bo:ban nội chính trung ương",
+      "from_agency": "Ban Nội chính Trung ương",
+      "to_agency_id": "noi-bo:tỉnh ủy nam định",
+      "to_agency": "Tỉnh ủy Nam Định",
+      "date": "2021-05-06",
+      "time_note": null,
+      "evidence": [
+        {
+          "page_id": 19547607,
+          "excerpt": "Ngày 06 tháng 5 năm [[2021]], Phạm Gia Túc được Bộ Chính trị cho thôi giữ chức Phó Trưởng Ban Nội Chính Trung ương và điều động tới tỉnh [[Nam Định (tỉnh)|Nam Định]], phân công tham gia Ban Chấp hành, Ban Thường vụ Tỉnh ủy Nam Định để giữ chức Bí thư [[Tỉnh ủy Nam Định]].",
+          "url": "https://vi.wikipedia.org/w/index.php?oldid=75790863",
+          "revision_id": 75790863
+        }
+      ]
+    },
+    {
+      "transfer_id": "pham-tat-thang-2021-05-13",
+      "person_id": "Q10807051",
+      "person": "Phạm Tất Thắng",
+      "from_agency_id": "noi-bo:ủy ban văn hóa, giáo dục, thanh niên, thiếu niên và nhi đồng của quốc hội",
+      "from_agency": "Ủy ban Văn hóa, Giáo dục, Thanh niên, Thiếu niên và Nhi đồng của Quốc hội",
+      "to_agency_id": "noi-bo:ban dân vận trung ương",
+      "to_agency": "Ban Dân vận Trung ương",
+      "date": "2021-05-13",
+      "time_note": null,
+      "evidence": [
+        {
+          "page_id": 1463446,
+          "excerpt": "Ngày 13 tháng 05 năm 2021, Tại Hội nghị, ông Hà Ban, Phó Trưởng Ban Tổ chức Trung ương công bố quyết định của Bộ Chính trị điều động, phân công ông Phạm Tất Thắng, Ủy viên Trung ương Đảng thôi chức vụ Phó Chủ nhiệm Ủy ban Văn hóa, Giáo dục, Thanh niên, Thiếu niên và Nhi đồng của Quốc hội về làm Phó Trưởng Ban Dân vận Trung ương.",
+          "url": "https://vi.wikipedia.org/w/index.php?oldid=75748452",
+          "revision_id": 75748452
+        }
+      ]
+    },
+    {
+      "transfer_id": "nghiem-xuan-thanh-2024-11-02",
+      "person_id": "Q109438994",
+      "person": "Nghiêm Xuân Thành",
+      "from_agency_id": "noi-bo:tỉnh ủy hậu giang",
+      "from_agency": "Tỉnh ủy Hậu Giang",
+      "to_agency_id": "noi-bo:tỉnh ủy khánh hòa",
+      "to_agency": "Tỉnh ủy Khánh Hòa",
+      "date": "2024-11-02",
+      "time_note": null,
+      "evidence": [
+        {
+          "page_id": 19613297,
+          "excerpt": "Chiều ngày [[2 tháng 11]] năm [[2024]], tại Tỉnh ủy Khánh Hòa, [[Trưởng ban Tổ chức Trung ương Đảng Cộng sản Việt Nam]] [[Lê Minh Hưng]] đã trao quyết định của Bộ Chính trị về việc điều động, chỉ định ông Nghiêm Xuân Thành giữ chức Bí thư Tỉnh ủy Khánh Hòa.\n\nBộ Chính trị quyết định ông Nghiêm Xuân Thành, Ủy viên Trung ương Đảng, Bí thư Tỉnh ủy Hậu Giang thôi tham gia Ban chấp hành, Ban Thường vụ Tỉnh ủy và thôi giữ chức Bí thư Tỉnh ủy Hậu Giang nhiệm kỳ 2020 - 2025; điều động, phân công, chỉ định tham gia Ban chấp hành, Ban Thường vụ Tỉnh ủy và giữ chức Bí thư Tỉnh ủy Khánh Hòa nhiệm kỳ 2020 - 2025.",
+          "url": "https://vi.wikipedia.org/w/index.php?oldid=75807354",
+          "revision_id": 75807354
+        }
+      ]
+    },
+    {
+      "transfer_id": "bui-van-nghiem-2025-01-18",
+      "person_id": "Q65174425",
+      "person": "Bùi Văn Nghiêm",
+      "from_agency_id": "noi-bo:tỉnh ủy vĩnh long",
+      "from_agency": "Tỉnh ủy Vĩnh Long",
+      "to_agency_id": "noi-bo:ban nội chính trung ương",
+      "to_agency": "Ban Nội chính Trung ương",
+      "date": "2025-01-18",
+      "time_note": null,
+      "evidence": [
+        {
+          "page_id": 14945457,
+          "excerpt": "Chiều ngày 18 tháng 1 năm 2025, [[Bộ Chính trị Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam|Bộ Chính trị]] quyết định ông Bùi Văn Nghiêm, Ủy viên Trung ương Đảng, Bí thư Tỉnh ủy, Chủ tịch HĐND tỉnh Vĩnh Long thôi tham gia Ban Chấp hành, Ban Thường vụ, thôi giữ chức Bí thư Tỉnh ủy Vĩnh Long, nhiệm kỳ 2020-2025. Đồng thời, [[Bộ Chính trị Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam|Bộ Chính trị]] điều động, phân công, bổ nhiệm ông Bùi Văn Nghiêm giữ chức Phó Trưởng [[Ban Nội chính Trung ương Đảng Cộng sản Việt Nam|ban Nội chính Trung ương]].",
+          "url": "https://vi.wikipedia.org/w/index.php?oldid=75813339",
+          "revision_id": 75813339
+        }
+      ]
+    }
+  ],
+  "local_history_count": [
+    {
+      "person_count": 0,
+      "stage_count": 0
+    }
+  ]
+}

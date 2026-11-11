@@ -1,0 +1,37 @@
+{
+  "collection_sha256": "8e346c6007d934ed8cb66b8585819f4788c9b01b2a5e517f69c066bc5f731469",
+  "agencies": {
+    "Q5060621": {
+      "name": "Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam",
+      "level": "central",
+      "sector": "party"
+    }
+  },
+  "decisions": {
+    "8ed3247d4d785ff4f25ee77411bea94e81a738699d0c8d33265645baa6147198": {
+      "status": "approved",
+      "passage": ["18 tháng 12 năm 1986", "27 tháng 6 năm 1991"],
+      "reason": "Infobox của Nguyễn Văn Linh ghi chức Tổng Bí thư tại Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam, bắt đầu ngày 18 tháng 12 năm 1986 và kết thúc ngày 27 tháng 6 năm 1991."
+    },
+    "da8748b94224d861082f6db55c9710b532fc830867b2e64b71947cf477f8b87d": {
+      "status": "approved",
+      "passage": ["14 tháng 7 năm 1986", "18 tháng 12 năm 1986"],
+      "reason": "Infobox của Trường Chinh ghi chức Tổng Bí thư Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam và xác nhận cả hai mốc trong năm 1986."
+    },
+    "8772e96d343978e6403c7f3106db2b55ba326edd63ce34794ed67d6ceb66f87a": {
+      "status": "rejected",
+      "reason": "Nhiệm kỳ Chủ tịch Quốc hội Việt Nam trong đoạn trích đã kết thúc năm 1981, trước năm 1986."
+    }
+  },
+  "successions": [
+    {
+      "successor_term": "8ed3247d4d785ff4f25ee77411bea94e81a738699d0c8d33265645baa6147198",
+      "predecessor_term": "da8748b94224d861082f6db55c9710b532fc830867b2e64b71947cf477f8b87d",
+      "reason": "Infobox của Nguyễn Văn Linh ghi Trường Chinh là người tiền nhiệm ở chức Tổng Bí thư tại Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam và ghi ngày nhận chức 18 tháng 12 năm 1986.",
+      "evidence": {
+        "revision_id": 75795307,
+        "excerpt": "| office = [[Tập tin:Communist_Party_of_Vietnam_flag_logo.svg|22px]]<br/>[[Tổng Bí thư Đảng Cộng sản Việt Nam|Tổng Bí thư]] [[Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam]]\n| term_start = 18 tháng 12 năm 1986\n| term_end = 27 tháng 6 năm 1991\n| predecessor = [[Trường Chinh]]"
+      }
+    }
+  ]
+}

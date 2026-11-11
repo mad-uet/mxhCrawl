@@ -1,0 +1,84 @@
+{
+  "snapshot": "574973273e89df1612a537a778ec2c502b27293addd3a180aea7498cb3dc3118",
+  "graph_edges_sha256": "cbd02342c66a81fe9d4f6e84ff870c466fe40a8f6f8fd58c9b2453b8258fbdbf",
+  "sample_sha256": "0359806d1bc2746d644c69c7467b9b448821a6f1fd5e795b1767c44c00bd88da",
+  "verdicts_sha256": "3fdda6a3480bb24cdeea3626d5b207107eb9be8b1254d1f32e1d6a2e4d7a35fb",
+  "edge_count": 65711,
+  "sample_count": 148,
+  "correct_count": 141,
+  "relationships": [
+    {
+      "kind": "BAU",
+      "N": 7,
+      "n": 7,
+      "k": 7,
+      "rate": 1.0
+    },
+    {
+      "kind": "BO_NHIEM",
+      "N": 7,
+      "n": 7,
+      "k": 7,
+      "rate": 1.0
+    },
+    {
+      "kind": "CHUYEN_CONG_TAC",
+      "N": 13,
+      "n": 13,
+      "k": 13,
+      "rate": 1.0
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "N": 62294,
+      "n": 30,
+      "k": 30,
+      "rate": 1.0
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "N": 2988,
+      "n": 30,
+      "k": 23,
+      "rate": 0.7666666666666667
+    },
+    {
+      "kind": "KE_NHIEM",
+      "N": 371,
+      "n": 30,
+      "k": 30,
+      "rate": 1.0
+    },
+    {
+      "kind": "KE_THUA_TO_CHUC",
+      "N": 13,
+      "n": 13,
+      "k": 13,
+      "rate": 1.0
+    },
+    {
+      "kind": "MIEN_NHIEM",
+      "N": 9,
+      "n": 9,
+      "k": 9,
+      "rate": 1.0
+    },
+    {
+      "kind": "PHE_CHUAN",
+      "N": 7,
+      "n": 7,
+      "k": 7,
+      "rate": 1.0
+    },
+    {
+      "kind": "TRUC_THUOC",
+      "N": 2,
+      "n": 2,
+      "k": 2,
+      "rate": 1.0
+    }
+  ],
+  "weighted_accuracy": 0.9893899042778226,
+  "weighted_accuracy_fraction": "325069/328555",
+  "meets_accuracy_minimum": true
+}

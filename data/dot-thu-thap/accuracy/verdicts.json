@@ -1,0 +1,893 @@
+{
+  "sample_sha256": "0359806d1bc2746d644c69c7467b9b448821a6f1fd5e795b1767c44c00bd88da",
+  "verdicts": [
+    {
+      "kind": "BAU",
+      "edge_id": "4d4bbb9ccfd21767d8ea6bc465a7a9ca55c662901b224d2ed3c5c2b496c3f367",
+      "correct": true,
+      "reason": "Phiên bản 75747775 bài Lê Minh Khái (Q24957821) có nguyên văn xác nhận ngày 28/7/2021 Quốc hội Việt Nam khóa XV (khớp Q1765001, phân biệt với người đề nghị là Thủ tướng Phạm Minh Chính) bầu ông giữ chức Phó Thủ tướng Chính phủ nhiệm kỳ 2021-2026; đúng chiều cơ quan -> cán bộ, đúng mốc 2021-07-28 (>=1986), đại từ 'ông' trong mục Phó Thủ tướng Chính phủ chỉ đích danh Lê Minh Khái."
+    },
+    {
+      "kind": "BAU",
+      "edge_id": "5285db2765e026d09082e318296ae52a805262acfc8e45b2509c21cd71d0492e",
+      "correct": true,
+      "reason": "Phiên bản 74874501 bài Hoàng Xuân Ánh (Q49054560) có nguyên văn xác nhận ngày 27/5/2015 Hội đồng nhân dân tỉnh Cao Bằng bầu ông Hoàng Xuân Ánh giữ chức Chủ tịch Ủy ban nhân dân tỉnh Cao Bằng khóa XV; đúng chiều cơ quan cấp tỉnh -> cán bộ, đúng loại BAU và mốc 2015-05-27 (>=1986)."
+    },
+    {
+      "kind": "BAU",
+      "edge_id": "5ea862f607cbbbc1d63b226b1d06c3d59faccdf7167d75314d764c85520426f9",
+      "correct": true,
+      "reason": "Phiên bản 75746963 bài Bùi Thanh Sơn (Q30921853) có nguyên văn xác nhận sáng 8/4/2021 ông (Bùi Thanh Sơn, theo ngữ cảnh tiểu sử và mục Bộ trưởng Bộ Ngoại giao) được Quốc hội Việt Nam khóa XIV (Q1765001, phân biệt với người đề nghị là Thủ tướng Phạm Minh Chính) bầu làm Bộ trưởng Bộ Ngoại giao; đúng chiều, chức vụ và mốc 2021-04-08 (>=1986)."
+    },
+    {
+      "kind": "BAU",
+      "edge_id": "74cad1f7ffc0433da93f21fb28c5419485cb2afe4205ae95fa0ed3c818bde895",
+      "correct": true,
+      "reason": "Phiên bản 75390321 bài Bùi Văn Khánh (Q86005236) có nguyên văn xác nhận tại kỳ họp thứ 9 diễn ra từ ngày 17 đến 19/7/2019, Hội đồng nhân dân tỉnh Hòa Bình bầu ông Bùi Văn Khánh giữ chức Chủ tịch Ủy ban nhân dân tỉnh Hòa Bình; đoạn trích không chốt ngày bỏ phiếu riêng nên độ chi tiết 2019-07 là phù hợp, đúng chiều và phạm vi >=1986."
+    },
+    {
+      "kind": "BAU",
+      "edge_id": "77f3b1cca494e56ec9d2b5c2a821429b7edc62312b7fa6de3961d822f7fea8e6",
+      "correct": true,
+      "reason": "Phiên bản 74960324 bài Trần Thị Diệu Thúy (Q10829504) có nguyên văn xác nhận sáng 19/5/2024 Hội đồng nhân dân Thành phố Hồ Chí Minh bầu bà (Trần Thị Diệu Thúy, khớp ngữ cảnh tiểu sử và hộp thông tin) làm Phó Chủ tịch Ủy ban nhân dân Thành phố Hồ Chí Minh; đúng cơ quan cấp tỉnh -> cán bộ, đúng loại BAU và mốc 2024-05-19 (>=1986)."
+    },
+    {
+      "kind": "BAU",
+      "edge_id": "8adbb4f3a820ad5dc0cbf934e6af16cdf115315d1b17121b78fda5371b22e9a4",
+      "correct": true,
+      "reason": "Phiên bản 75825887 bài Vương Đình Huệ (Q2595973) có nguyên văn xác nhận ngày 31/1/2021 tại phiên họp đầu tiên của Trung ương Đảng khóa XIII (Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam, Q5060621), ông (Vương Đình Huệ theo ngữ cảnh chuỗi tiểu sử) được bầu làm Ủy viên Bộ Chính trị khóa XIII; đúng cơ quan -> cán bộ, chức vụ và mốc 2021-01-31 (>=1986)."
+    },
+    {
+      "kind": "BAU",
+      "edge_id": "d01f956b09dcb2079009450c72297cffbe7a68b5ef8f474fc2bff0223c8f3c45",
+      "correct": true,
+      "reason": "Phiên bản 75715904 bài Bùi Thị Minh Hoài (Q49054637) có nguyên văn xác nhận ngày 16/5/2024 trong Hội nghị lần thứ 9 khóa XIII của Đảng Cộng sản Việt Nam (hội nghị Ban Chấp hành Trung ương Đảng, Q5060621), bà Hoài được bầu bổ sung vào Bộ Chính trị (Ủy viên Bộ Chính trị); đúng chiều, loại BAU và mốc 2024-05-16 (>=1986)."
+    },
+    {
+      "kind": "BO_NHIEM",
+      "edge_id": "16162470285f78db657c709913a2ca480654bc7d961d983b217093261ebe0f2d",
+      "correct": true,
+      "reason": "Phiên bản 75747775 bài Lê Minh Khái (Q24957821) có nguyên văn xác nhận chiều 26/10/2017 Chủ tịch nước Trần Đại Quang (Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam) bổ nhiệm ông Lê Minh Khái giữ chức Tổng Thanh tra Chính phủ, tách biệt rõ với bước Quốc hội đồng ý trước đó; đúng chiều, loại BO_NHIEM và mốc 2017-10-26 (>=1986)."
+    },
+    {
+      "kind": "BO_NHIEM",
+      "edge_id": "27b2018ded25c0c2298d4514f948afe5f747d459d54f4efd7dd6a5195b63f1de",
+      "correct": true,
+      "reason": "Phiên bản 75644083 bài Nguyễn Tân Cương (Q20025996) có nguyên văn xác nhận ngày 2/6/2021 ông (Nguyễn Tân Cương, được nêu đích danh ở câu kế tiếp) được Chủ tịch nước Nguyễn Xuân Phúc ký quyết định số 909/QĐ-CTN bổ nhiệm giữ chức Tổng Tham mưu trưởng Quân đội nhân dân Việt Nam; đúng chiều, chức vụ và mốc quyết định 2021-06-02 (>=1986)."
+    },
+    {
+      "kind": "BO_NHIEM",
+      "edge_id": "405271a928381c6ebd7d014cbd5bad387a02d08f0cb68d0b6e6a91f1e718d06e",
+      "correct": true,
+      "reason": "Phiên bản 75690370 bài Lê Huy Vịnh (Q24956381) có nguyên văn xác nhận ngày 25/10/2020 tại Quyết định số 1651/QĐ-TTg, Thủ tướng Chính phủ bổ nhiệm Thượng tướng Lê Huy Vịnh giữ chức Thứ trưởng Bộ Quốc phòng; đúng chiều, chức vụ và mốc 2020-10-25 (>=1986)."
+    },
+    {
+      "kind": "BO_NHIEM",
+      "edge_id": "ca1b0b4be600d86d9b26e675cf51f26eac8257a5c8280421e95b2f38b67491b6",
+      "correct": true,
+      "reason": "Phiên bản 75715870 bài Lê Thành Long (Q24958947) có nguyên văn xác nhận ngày 28/7/2021, sau khi được Quốc hội phê chuẩn, Chủ tịch nước bổ nhiệm (ông Lê Thành Long theo ngữ cảnh chuỗi sự kiện tiểu sử) giữ chức Bộ trưởng Bộ Tư pháp; phân biệt đúng hành vi bổ nhiệm của Chủ tịch nước với phê chuẩn của Quốc hội, đúng mốc 2021-07-28 (>=1986)."
+    },
+    {
+      "kind": "BO_NHIEM",
+      "edge_id": "cf0bc14a932e0444a1abfa90d0e63a65e74c668b35dae9aabcbcca366e83a287",
+      "correct": true,
+      "reason": "Phiên bản 75747788 bài Lê Quân (Q30921476) có nguyên văn xác nhận ngày 03/09/2025 Thủ tướng Chính phủ quyết định điều động, bổ nhiệm ông Lê Quân giữ chức Thứ trưởng Bộ Giáo dục và Đào tạo; đúng chiều, loại BO_NHIEM, chức vụ và mốc 2025-09-03 (>=1986)."
+    },
+    {
+      "kind": "BO_NHIEM",
+      "edge_id": "ea6ccaf4b643fb3030bd36fe218654722870ed570cf354cb80c2898aefff5292",
+      "correct": true,
+      "reason": "Phiên bản 75706257 bài Hoàng Xuân Chiến (Q24958786) có nguyên văn xác nhận ngày 14/07/2020 tại Quyết định số 1026/QĐ-TTg, Thủ tướng Nguyễn Xuân Phúc (Thủ tướng Chính phủ, phân biệt với cơ quan đề nghị là Thường vụ Quân ủy Trung ương nêu ở đoạn kế tiếp) bổ nhiệm ông Hoàng Xuân Chiến giữ chức Thứ trưởng Bộ Quốc phòng; đúng chiều và mốc 2020-07-14 (>=1986)."
+    },
+    {
+      "kind": "BO_NHIEM",
+      "edge_id": "fce5f275c25b30bb3f570ac3c49e468d60df21c08e83e48a95f8d9d437ae6da2",
+      "correct": true,
+      "reason": "Phiên bản 75813640 bài Lê Minh Trí (Q16480107) có nguyên văn xác nhận chiều 30/1/2026, theo quyết định của Bộ Chính trị (phân biệt với Tổng Bí thư Tô Lâm chỉ chủ trì lễ công bố và trao quyết định), ông Lê Minh Trí được phân công, bổ nhiệm giữ chức Trưởng Ban Nội chính Trung ương; đúng chiều và mốc 2026-01-30 (>=1986, trước mốc chốt 25/11/2026)."
+    },
+    {
+      "kind": "CHUYEN_CONG_TAC",
+      "edge_id": "Q49055632:1988:noi-bo:ban tổ chức tỉnh ủy an giang:noi-bo:sở nông nghiệp tỉnh an giang",
+      "correct": true,
+      "reason": "Phiên bản 74989598 (bài Nguyễn Minh Nhị, Q49055632) ghi nguyên văn năm 1988 ông được chuyển công tác từ Phó Trưởng ban Tổ chức Tỉnh ủy An Giang sang làm Giám đốc Sở Nông nghiệp tỉnh An Giang; đúng người, đúng hai cơ quan cấp tỉnh, đúng chiều đi-đến và mốc 1988 (>=1986)."
+    },
+    {
+      "kind": "CHUYEN_CONG_TAC",
+      "edge_id": "bui-van-nghiem-2025-01-18",
+      "correct": true,
+      "reason": "Phiên bản 75813339 (bài Bùi Văn Nghiêm, Q65174425) xác nhận chiều ngày 18/01/2025 Bộ Chính trị quyết định ông thôi giữ chức Bí thư Tỉnh ủy Vĩnh Long, đồng thời điều động, phân công, bổ nhiệm giữ chức Phó Trưởng Ban Nội chính Trung ương; đúng cán bộ, chiều chuyển và ngày 2025-01-18 (>=1986)."
+    },
+    {
+      "kind": "CHUYEN_CONG_TAC",
+      "edge_id": "duong-van-trang-2020-05-31",
+      "correct": true,
+      "reason": "Phiên bản 75822136 (bài Dương Văn Trang, Q10757633) xác nhận ngày 31/05/2020 Bộ Chính trị điều động, phân công ông thôi giữ chức Bí thư Tỉnh ủy Gia Lai để chỉ định giữ chức Bí thư Tỉnh ủy Kon Tum; đúng cán bộ, hai cơ quan, chiều chuyển và mốc quyết định 2020-05-31 (>=1986)."
+    },
+    {
+      "kind": "CHUYEN_CONG_TAC",
+      "edge_id": "hoang-dang-quang-2020-07-22",
+      "correct": true,
+      "reason": "Phiên bản 75747494 (bài Hoàng Đăng Quang, Q10769151) xác nhận ngày 22/07/2020 Bộ Chính trị cho ông thôi giữ chức Bí thư Tỉnh ủy Quảng Bình, đồng thời điều động, phân công giữ chức Phó Trưởng Ban Tổ chức Trung ương; đúng cán bộ, chiều chuyển và ngày 2020-07-22 (>=1986)."
+    },
+    {
+      "kind": "CHUYEN_CONG_TAC",
+      "edge_id": "hoang-van-tra-2014-03",
+      "correct": true,
+      "reason": "Phiên bản 75747528 (bài Hoàng Văn Trà, Q47506351) xác nhận tháng 03/2014 Ban Bí thư quyết định luân chuyển, phân công ông từ ủy viên Ủy ban Kiểm tra Trung ương về giữ chức Phó Bí thư Tỉnh ủy Phú Yên; đúng cán bộ, chiều chuyển và mốc 2014-03 (>=1986)."
+    },
+    {
+      "kind": "CHUYEN_CONG_TAC",
+      "edge_id": "hoang-van-tra-2018-08-07",
+      "correct": true,
+      "reason": "Phiên bản 75747528 (bài Hoàng Văn Trà, Q47506351) xác nhận ngày 07/08/2018 ông nhận quyết định thôi giữ chức Phó Bí thư Tỉnh ủy Phú Yên và nhận quyết định điều động làm Ủy viên Ủy ban Kiểm tra Trung ương khóa XII; đúng cán bộ, chiều chuyển và ngày 2018-08-07 (>=1986)."
+    },
+    {
+      "kind": "CHUYEN_CONG_TAC",
+      "edge_id": "nghiem-xuan-thanh-2024-11-02",
+      "correct": true,
+      "reason": "Thân bài của phiên bản 75807354 ghi chiều 02/11/2024 trao quyết định điều động Nghiêm Xuân Thành từ Tỉnh ủy Hậu Giang sang Tỉnh ủy Khánh Hòa. Infobox ghi đúng ngày này là mốc kết thúc nhiệm kỳ Bí thư ở Hậu Giang và bắt đầu nhiệm kỳ Bí thư ở Khánh Hòa."
+    },
+    {
+      "kind": "CHUYEN_CONG_TAC",
+      "edge_id": "nguyen-hong-dien-2020-05-07",
+      "correct": true,
+      "reason": "Phiên bản 75715899 (bài Nguyễn Hồng Diên, Q24953723) xác nhận ngày 07/05/2020 theo quyết định của Bộ Chính trị ông thôi giữ chức Bí thư Tỉnh ủy Thái Bình để giữ chức Phó Trưởng Ban Tuyên giáo Trung ương; đúng cán bộ, chiều chuyển giữa hai cơ quan và ngày 2020-05-07 (>=1986)."
+    },
+    {
+      "kind": "CHUYEN_CONG_TAC",
+      "edge_id": "pham-gia-tuc-2017-12",
+      "correct": true,
+      "reason": "Phiên bản 75790863 (bài Phạm Gia Túc, Q105149971) xác nhận tháng 12/2017 Bộ Chính trị điều động ông về Trung ương, miễn nhiệm Phó Bí thư Thành ủy Cần Thơ và bổ nhiệm Phó Trưởng Ban Nội chính Trung ương; đúng cán bộ, chiều chuyển và mốc 2017-12 (>=1986)."
+    },
+    {
+      "kind": "CHUYEN_CONG_TAC",
+      "edge_id": "pham-gia-tuc-2021-05-06",
+      "correct": true,
+      "reason": "Phiên bản 75790863 (bài Phạm Gia Túc, Q105149971) xác nhận ngày 06/05/2021 ông được Bộ Chính trị cho thôi Phó Trưởng Ban Nội chính Trung ương và điều động về Tỉnh ủy Nam Định giữ chức Bí thư Tỉnh ủy Nam Định; đúng cán bộ, chiều chuyển và ngày 2021-05-06 (>=1986)."
+    },
+    {
+      "kind": "CHUYEN_CONG_TAC",
+      "edge_id": "pham-tat-thang-2021-05-13",
+      "correct": true,
+      "reason": "Phiên bản 75748452 (bài Phạm Tất Thắng, Q10807051) xác nhận ngày 13/05/2021 công bố quyết định của Bộ Chính trị điều động, phân công ông thôi Phó Chủ nhiệm Ủy ban Văn hóa, Giáo dục, Thanh niên, Thiếu niên và Nhi đồng của Quốc hội về làm Phó Trưởng Ban Dân vận Trung ương; đúng cán bộ, chiều chuyển và ngày 2021-05-13 (>=1986)."
+    },
+    {
+      "kind": "CHUYEN_CONG_TAC",
+      "edge_id": "phan-dinh-trac-2013-02-20",
+      "correct": true,
+      "reason": "Phiên bản 75748473 (bài Phan Đình Trạc, Q10805156) xác nhận ngày 20/02/2013 ông thôi giữ chức Bí thư Tỉnh ủy Nghệ An và được Bộ Chính trị điều động làm Phó Trưởng Ban Nội chính Trung ương; đúng cán bộ, chiều chuyển và mốc 2013-02-20 (>=1986)."
+    },
+    {
+      "kind": "CHUYEN_CONG_TAC",
+      "edge_id": "trieu-tai-vinh-2019-07-02",
+      "correct": true,
+      "reason": "Phiên bản 75748971 (bài Triệu Tài Vinh, Q24957810) xác nhận ngày 02/07/2019 ông thôi giữ chức Bí thư Tỉnh ủy Hà Giang và được điều động, bổ nhiệm giữ chức Phó Trưởng Ban Kinh tế Trung ương; đúng cán bộ, chiều chuyển và ngày 2019-07-02 (>=1986)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "046eba17fc0a1a9506040cece66ddefcd53a87e5e2f228056f4f8477ac1b7c19",
+      "correct": true,
+      "reason": "Bản lưu rev 75736739 (page_id=19955273) khớp URL/ID; mục 'Ủy viên chính thức (180)' xác nhận Trần Thanh Lâm (Q135551800, STT 51) và Nguyễn Hải Ninh (chính khách) (Q61129349, STT 74) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa XIV từ 2026-01-22 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "069220fa2b931c635b1c05fe0bcce44836ea176a756544e4f7e6466391106554",
+      "correct": true,
+      "reason": "Bản lưu rev 75736739 (page_id=19955273) khớp URL/ID; mục 'Ủy viên chính thức (180)' xác nhận Nguyễn Hồng Diên (Q24953723, STT 11) và Nguyễn Hải Ninh (chính khách) (Q61129349, STT 74) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa XIV từ 2026-01-22 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "1f1fda3d01110d879e4ca34f3f2fda35e9387e4faf09d9c4a29e9e86ac0d7484",
+      "correct": true,
+      "reason": "Bản lưu rev 75797541 (page_id=3306725) khớp URL/ID; mục 'Ủy viên chính thức Ban Chấp hành Trung ương' xác nhận Võ Trọng Việt (Q10833289, STT 166) và Nguyễn Xuân Tiến (Q24957847, STT 148) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa XII từ 2016-01-26 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "21458acda6d486cb496deaf75aeb76704cd56309e5aad90c507b50cb36c9d5fe",
+      "correct": true,
+      "reason": "Bản lưu rev 75797541 (page_id=3306725) khớp URL/ID; mục 'Ủy viên chính thức Ban Chấp hành Trung ương' xác nhận Nguyễn Phương Nam (Q20025991, STT 96) và Chẩu Văn Lâm (Q30921973, STT 76) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa XII từ 2016-01-26 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "316d8755903d95e54226a064cb1e37868bb80fbc100a59a5a6173b6e35b20b84",
+      "correct": true,
+      "reason": "Bản lưu rev 75797541 (page_id=3306725) khớp URL/ID; mục 'Ủy viên chính thức Ban Chấp hành Trung ương' xác nhận Nguyễn Thị Thanh (chính khách) (Q10799695, STT 136) và Lê Thị Thủy (Q24956955, STT 146) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa XII từ 2016-01-26 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "3aec09a7a5858b1916327201221c3e8f3a0a1bf303379dabe6f986bf0a36f4ba",
+      "correct": true,
+      "reason": "Bản lưu rev 75820662 (page_id=49976) khớp URL/ID; mục 'Danh sách ủy viên' xác nhận Đỗ Nguyên Phương (Q10842139, STT 98) và Phạm Quang Nghị (Q7180375, STT 82) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa IX từ 2001-04-22 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "49daf7723e9cf9e83cdc4cfb334e089bd18993cbe29f2894fb1f831a10a3be33",
+      "correct": true,
+      "reason": "Bản lưu rev 75820213 (page_id=46965) khớp URL/ID; mục 'Ủy viên chính thức' xác nhận Đoàn Duy Thành (Q10840290, STT 98) và Hoàng Minh Thắng (Q130213093, STT 103) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa VI từ 1986-12-18 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "615f32b0fb791e73bb4085efe7ccb79f89c0061034d542958beef6d90848fd3c",
+      "correct": true,
+      "reason": "Bản lưu rev 75736739 (page_id=19955273) khớp URL/ID; mục 'Ủy viên chính thức (180)' xác nhận Hoàng Thanh Tùng (chính khách) (Q49054233, STT 114) và Dương Quốc Huy (viwiki:19978438, STT 41) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa XIV từ 2026-01-22 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "636cc2719a66d7b8de0a95bb7c180bc195dec603b926b98b4decb19152e79aba",
+      "correct": true,
+      "reason": "Bản lưu rev 75736739 (page_id=19955273) khớp URL/ID; mục 'Ủy viên chính thức (180)' xác nhận Hà Quốc Trị (Q116783514, STT 108) và Vũ Trung Kiên (viwiki:19966433, STT 47) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa XIV từ 2026-01-22 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "6d80fad59bbc2b487747aaa30ae55f9ca83957a8e3693e51df8fbd518fff747f",
+      "correct": true,
+      "reason": "Bản lưu rev 75821780 (page_id=38128) khớp URL/ID; mục 'Ủy viên chính thức' xác nhận Nguyễn Văn Chiền (Q10799880, STT 12) và Trần Đình Thành (Q16480252, STT 129) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa X từ 2006-04-25 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "7d431885679eba2e96d8919fff8982879284ea435dada5c5a0a5442ed161ce03",
+      "correct": true,
+      "reason": "Bản lưu rev 75797541 (page_id=3306725) khớp URL/ID; mục 'Ủy viên chính thức Ban Chấp hành Trung ương' xác nhận Nguyễn Hạnh Phúc (Q10799135, STT 112) và Bùi Văn Hải (Q19704961, STT 54) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa XII từ 2016-01-26 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "7e2de5a5ac3295c96e3d48cb69fbc10f5afea1ee6747ae3306b1d38034306ed5",
+      "correct": true,
+      "reason": "Bản lưu rev 75820662 (page_id=49976) khớp URL/ID; mục 'Danh sách ủy viên' xác nhận Nguyễn Khoa Điềm (Q10799213, STT 24) và Trương Mỹ Hoa (Q7848000, STT 41) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa IX từ 2001-04-22 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "8320ca82de14b14153cec36a2202ea51fac9968250b223794a2c06ba56161192",
+      "correct": true,
+      "reason": "Bản lưu rev 75635183 (page_id=46886) khớp URL/ID; mục 'Danh sách ủy viên' xác nhận Hữu Thọ (Q10772450, STT 138) và Nguyễn Huy Hiệu (Q10799108, STT 44) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa VIII từ 1996-07-01 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "84170645afa58ff4ba7e2123cae3258187745f0df8e7be426f3e82fcb3093bfa",
+      "correct": true,
+      "reason": "Bản lưu rev 75635183 (page_id=46886) khớp URL/ID; mục 'Danh sách ủy viên' xác nhận Hà Thị Khiết (Q10770600, STT 66) và Phan Trung Kiên (Q10805105, STT 71) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa VIII từ 1996-07-01 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "8d48095285e6547e55bebc2f755a77f44d4da445702130d9247fd1dd5b4d0eae",
+      "correct": true,
+      "reason": "Bản lưu rev 75736739 (page_id=19955273) khớp URL/ID; mục 'Ủy viên chính thức (180)' xác nhận Nguyễn Khắc Thận (Q107289491, STT 170) và Lê Xuân Thế (viwiki:19966494, STT 98) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa XIV từ 2026-01-22 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "8f7c503b46aa4aa847dc33b5b2e0e2eb62a277387f9262a01114b819b27b844e",
+      "correct": true,
+      "reason": "Bản lưu rev 75820662 (page_id=49976) khớp URL/ID; mục 'Danh sách ủy viên' xác nhận Lê Minh Hương (Q10787737, STT 55) và Trần Hòa (chính khách) (Q30921298, STT 42) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa IX từ 2001-04-22 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống). Lưu ý: Lê Minh Hương: mất tại chức 05/2004, vẫn chồng lấn 2001–2004."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "9016aa246d7cd64b7d60e21c84530578e009eeb9b877be132f6d4bba57883dca",
+      "correct": true,
+      "reason": "Bản lưu rev 75635183 (page_id=46886) khớp URL/ID; mục 'Danh sách ủy viên' xác nhận Nguyễn Văn Tư (Q10800027, STT 163) và Võ Đức Huy (Q10833328, STT 60) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa VIII từ 1996-07-01 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "9847eec3449451bb69f96c0eb3649ce7913820f0a4342573fc1455c766433728",
+      "correct": true,
+      "reason": "Bản lưu rev 75797541 (page_id=3306725) khớp URL/ID; mục 'Ủy viên chính thức Ban Chấp hành Trung ương' xác nhận Trần Sỹ Thanh (Q10829469, STT 135) và Đào Việt Trung (Q10840482, STT 158) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa XII từ 2016-01-26 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống). Lưu ý: Đào Việt Trung: bảng ghi sinh 1958- và trang cá nhân ghi 1959, khớp cùng nhân vật."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "9cc074d3445d4a112b1a598b05e1cf434b86f6de96d05deff22fa59f846143dd",
+      "correct": true,
+      "reason": "Bản lưu rev 75821780 (page_id=38128) khớp URL/ID; mục 'Ủy viên chính thức' xác nhận Huỳnh Văn Be (Q10769951, STT 5) và Đào Ngọc Dung (Q10840462, STT 24) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa X từ 2006-04-25 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "9cef0ce9db0226a5d196277dcdd9ebdc87caec6dc5513ced7cf8d6a8a70aed4b",
+      "correct": true,
+      "reason": "Bản lưu rev 75797541 (page_id=3306725) khớp URL/ID; mục 'Ủy viên chính thức Ban Chấp hành Trung ương' xác nhận Hà Ngọc Chiến (Q10770557, STT 14) và Nguyễn Văn Thể (Q10799994, STT 143) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa XII từ 2016-01-26 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "aafd337ac1d21ff08b1f8a7135290e63e8a7785e82a60d3daeb3e532d239cdb4",
+      "correct": true,
+      "reason": "Bản lưu rev 75635183 (page_id=46886) khớp URL/ID; mục 'Danh sách ủy viên' xác nhận Nguyễn Cảnh Dinh (Q10799033, STT 17) và Nguyễn Dy Niên (Q10799078, STT 102) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa VIII từ 1996-07-01 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "bacc3c626690e1555c7e4d7c489ebc7d68717c85e4e20e83ae66d2c1eb8ced8f",
+      "correct": true,
+      "reason": "Bản lưu rev 75819854 (page_id=46881) khớp URL/ID; mục 'Danh sách ủy viên' xác nhận Đào Duy Tùng (Q10840450, STT 137) và Nguyễn Văn Hơn (Q47506398, STT 47) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa VII từ 1991-06-27 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "c28781b715b2a107f6e0fca22142a4e2da5dcec2fc48bdc56bcbf79cd1d5c3c9",
+      "correct": true,
+      "reason": "Bản lưu rev 75797541 (page_id=3306725) khớp URL/ID; mục 'Ủy viên chính thức Ban Chấp hành Trung ương' xác nhận Trần Đơn (Q20026211, STT 45) và Lê Minh Hưng (Q24254499, STT 67) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa XII từ 2016-01-26 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "d45de1260becc436deb9fb2c0f252f6c811341e97267040c5c9a62c63f2b18e1",
+      "correct": true,
+      "reason": "Bản lưu rev 75797541 (page_id=3306725) khớp URL/ID; mục 'Ủy viên chính thức Ban Chấp hành Trung ương' xác nhận Vũ Hải Sản (Q24958441, STT 123) và Lê Thanh Quang (Q49054419, STT 119) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa XII từ 2016-01-26 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống). Lưu ý: Lê Thanh Quang: nghỉ chữa bệnh từ 10/2019, vẫn chồng lấn 2016–10/2019."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "d7519fb4ff6d6e9d11081c2883d163d633c46c4c2fff645e9de66836587481c6",
+      "correct": true,
+      "reason": "Bản lưu rev 75819854 (page_id=46881) khớp URL/ID; mục 'Danh sách ủy viên' xác nhận Đặng Xuân Kỳ (Q10841614, STT 63) và Phạm Hưng (Q49055061, STT 49) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa VII từ 1991-06-27 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "d91b4c8f5bb935be58f16cc52bb31505e8d05d044e2bc5bc4525f19fd1d11d25",
+      "correct": true,
+      "reason": "Bản lưu rev 75797541 (page_id=3306725) khớp URL/ID; mục 'Ủy viên chính thức Ban Chấp hành Trung ương' xác nhận Điểu K'Ré (Q10840217, STT 72) và Trần Quang Phương (Q24956399, STT 115) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa XII từ 2016-01-26 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "de27d282d2a6cb01fe2e95c42578aec9ec7a4b784c257ce360adb1c47c20bacd",
+      "correct": true,
+      "reason": "Bản lưu rev 75736739 (page_id=19955273) khớp URL/ID; mục 'Ủy viên chính thức (180)' xác nhận Nguyễn Văn Được (chính trị gia) (Q107248790, STT 136) và Lê Tiến Châu (Q61128959, STT 130) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa XIV từ 2026-01-22 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "e504bb24eee2fad87620dafd97f756473f5549f7ca5c449e39a1ce027213c60f",
+      "correct": true,
+      "reason": "Bản lưu rev 75736739 (page_id=19955273) khớp URL/ID; mục 'Ủy viên chính thức (180)' xác nhận Trịnh Việt Hùng (Q107299194, STT 142) và Lê Quốc Minh (Q98748545, STT 62) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa XIV từ 2026-01-22 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "ee56ec0a6d198e10dd03e60bdeaa37f5177273f9b29b1a0d4598a60208a3d85c",
+      "correct": true,
+      "reason": "Bản lưu rev 75819854 (page_id=46881) khớp URL/ID; mục 'Danh sách ủy viên' xác nhận Phạm Văn Trà (Q1320534, STT 128) và Phan Văn Tiệm (Q20026494, STT 126) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa VII từ 1991-06-27 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống)."
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "edge_id": "f0c262b518474d787e3e58a2f0197b93eeae4c22c830d2957b7ccd0eee8816bc",
+      "correct": true,
+      "reason": "Bản lưu rev 75821780 (page_id=38128) khớp URL/ID; mục 'Ủy viên chính thức' xác nhận Nguyễn Khắc Nghiên (Q10799232, STT 89) và Trần Thị Kim Cúc (Q10829510, STT 16) cùng được bầu tại đại hội vào Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa X từ 2006-04-25 (>=1986), không thuộc diện bổ sung giữa nhiệm kỳ và không có mâu thuẫn ngày kết thúc (để trống). Lưu ý: Nguyễn Khắc Nghiên: mất tại chức 11/2010, vẫn chồng lấn 2006–2010."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "0004daaa1770523cd23088989c7b13ed48889c9837f34b287c1954b28a661663",
+      "correct": true,
+      "reason": "Phiên bản 75628290 (trang 590324, Q10772124 - Hồng Hà) khớp nguyên văn đoạn trích infobox 'Chánh Văn phòng Trung ương Đảng', từ '1 tháng 3 năm 1987' (1987-03-01) đến '27 tháng 6 năm 1991' (1991-06-27); thân bài xác nhận giai đoạn sau Đại hội VI (1986), đạt phạm vi >=1986 và đúng hai đầu mút."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "1b51be56702f0ed63ef65004ecb3f64b5a7b61d99a85b1f9203b27cae734e70e",
+      "correct": true,
+      "reason": "Phiên bản 75798751 (trang 19992426, viwiki:19992426 - Hà Thọ Bình) khớp nguyên văn đoạn trích infobox 'Phó Tham mưu trưởng Quân khu 4', 'tháng 3 năm 2017' (2017-03) đến 'tháng 2 năm 2018' (2018-02); mục Sự nghiệp xác nhận nguyên văn 'Tháng 3 năm 2017 - tháng 2 năm 2018, Phó Tham mưu trưởng Quân khu 4'."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "1b6d019dbb39f2aa5c48dc2e1aa7dbb5a5e05ac560b27e6e38cd5ed38293db6d",
+      "correct": false,
+      "reason": "Mốc bắt đầu 17/06/2010 trong infobox chưa được xác nhận nhất quán. Thân bài của phiên bản 75036363 ghi Quốc hội thông qua nghị quyết bổ nhiệm Phạm Vũ Luận làm Bộ trưởng Bộ Giáo dục và Đào tạo ngày 18/06/2010."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "25d22b1a0b13d9755fd6a35597d062c409ddf96b499cd93441cf472896b12daf",
+      "correct": true,
+      "reason": "Phiên bản 75682125 (trang 19966433, viwiki:19966433 - Vũ Trung Kiên) khớp nguyên văn infobox 'Ủy viên Trung ương Đảng khóa XIV', bắt đầu '22 tháng 1 năm 2026' (2026-01-22), kết thúc ''nay'' (end=null); mục Sự nghiệp xác nhận 'Ngày 22 tháng 1 năm 2026... Ủy viên Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa XIV'."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "25d39804e2950ddce825cbe6bc3ca1117533bc3b6d633c1a65fd210cfbcf6c78",
+      "correct": true,
+      "reason": "Phiên bản 75672898 (trang 806050, Q10799955 - Nguyễn Văn Nên) khớp nguyên văn infobox 'Chánh Văn phòng Trung ương Đảng', '4 tháng 2 năm 2016' (2016-02-04) đến '11 tháng 10 năm 2020' (2020-10-11); thân bài xác nhận đúng cả hai mốc phân công 04/02/2016 và miễn nhiệm 11/10/2020."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "3839d75034560cc093e714bdcdd1c7d81b238b13382470a2c445b1dd8d3b157d",
+      "correct": true,
+      "reason": "Phiên bản 75628034 (trang 815834, Q10787955 - Lê Vĩnh Tân) khớp nguyên văn infobox 'Thứ trưởng Bộ Nội vụ', '28 tháng 9 năm 2015' (2015-09-28) đến '9 tháng 4 năm 2016' (2016-04-09); thân bài xác nhận bổ nhiệm Thứ trưởng ngày 28/9/2015 và nêu ngày bổ nhiệm Bộ trưởng là 08/04/2016 (lệch 1 ngày so với infobox 9/4)."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "45f786daca6340523da957f3425339f90752ef3a1d64f88b5a3df452a0e0e57e",
+      "correct": true,
+      "reason": "Phiên bản 74787944 (trang 3423907, Q26237028 - Đinh Văn Điến) khớp nguyên văn infobox 'Chủ tịch Ủy ban nhân dân tỉnh Ninh Bình', '21 tháng 10 năm 2014' (2014-10-21) đến '9 tháng 12 năm 2020' (2020-12-09), phù hợp với mở đầu và thể loại nhiệm kỳ 2011–2016, 2016–2021."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "488633c2f4f2475c974bdccb7ab623d377a0def0000d8150013ef24b6094dbd7",
+      "correct": true,
+      "reason": "Phiên bản 74814443 (trang 792909, Q10771976 - Hồ Mẫu Ngoạt) khớp nguyên văn infobox 'Phó Chánh Văn phòng Trung ương Đảng', 'tháng 10 năm 2010' (2010-10) đến '19 tháng 1 năm 2011' (2011-01-19); thân bài xác nhận 'Tháng 10 năm 2010 được rút về Hà Nội làm Phó Chánh Văn phòng Trung ương' và khối chức vụ 3 nối tiếp từ 19/1/2011."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "49000a9a1e6ee8f63201b5283c7f0c64fd523fb6746dc10bac67fb84f3844bda",
+      "correct": false,
+      "reason": "Sai phạm vi cán bộ và cơ quan đích: Q701801 (Vương Nghị) là chính trị gia Cộng hòa Nhân dân Trung Hoa; đoạn trích ghi 'Bộ trưởng [[Bộ Ngoại giao (Trung Quốc)|Bộ Ngoại giao]]' nhưng cạnh lại gán vào nút noi-bo:bộ ngoại giao (Bộ Ngoại giao Việt Nam) và coi là cán bộ trong hệ thống Đảng/Nhà nước Việt Nam."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "49a132aa9701882f705497a2f2c8674c462ed9b361c1c360abfd63f0ca72706c",
+      "correct": false,
+      "reason": "Infobox ghi nhiệm kỳ Bí thư Thành ủy Hải Phòng bắt đầu 23/10/2015, nhưng thân bài của phiên bản 75822828 ghi Lê Văn Thành được bầu vào chức này sáng 24/10/2015. Nguồn không giải thích mốc 23/10."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "4c604f2e1a3801cc06548071ae314e06ffbb6158e6c07dfcf42f925d59934b24",
+      "correct": true,
+      "reason": "Phiên bản 75793956 (trang 612179, Q10769900 - Huỳnh Minh Chắc) khớp nguyên văn infobox 'Bí thư Tỉnh ủy Hậu Giang', '30 tháng 9 năm 2010' (2010-09-30) đến '4 tháng 10 năm 2015' (2015-10-04); thân bài xác nhận được bầu ngày 30/9/2010 và thôi giữ chức vào tháng 10/2015."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "52cd75c1749f3437bad08ea0f6c058d470b4122574198fd2f16b8435d4e1dec7",
+      "correct": true,
+      "reason": "Phiên bản 75702747 (trang 3280987, Q24957822 - Lê Viết Chữ) khớp nguyên văn infobox 'Bí thư Tỉnh ủy Quảng Ngãi', '18 tháng 6 năm 2015' (2015-06-18) đến '8 tháng 7 năm 2020' (2020-07-08); thân bài xác nhận chức vụ và việc nộp đơn xin thôi chức ngày 23/6/2020."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "593224d6375705e8809bc7b448b4d0d91210cd201744f93ec76c99d28dcef939",
+      "correct": true,
+      "reason": "Phiên bản 75392770 (trang 1463463, Q10829383 - Trần Minh Thống) khớp nguyên văn infobox 'Bí thư Tỉnh ủy Kiên Giang', bắt đầu '2015', kết thúc '2015'; thân bài xác nhận ông thôi giữ chức Bí thư Tỉnh ủy Kiên Giang khóa IX vào ngày 16/10/2015."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "724c5884244cf390c5c35efaa71f5a80e26d792389a5bfdbd7023caea35eba58",
+      "correct": true,
+      "reason": "Phiên bản 75796812 (trang 13954206, Q7833292 - Trần Đại Quang) khớp nguyên văn infobox 'Bộ trưởng Bộ Công an', '3 tháng 8 năm 2011' (2011-08-03) đến '8 tháng 4 năm 2016' (2016-04-08); mục Sự nghiệp chính trị xác nhận Quốc hội phê chuẩn ngày 3/8/2011 và miễn nhiệm ngày 8/4/2016."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "774b0a1d1a234ad82beaf64df596f142cad220f80059c57899d09ed0b3ae3931",
+      "correct": true,
+      "reason": "Phiên bản 75624790 (trang 19815538, Q120758721 - Thái Đại Ngọc) khớp nguyên văn infobox 'Ủy viên Trung ương Đảng khóa XIII, XIV', '30 tháng 1 năm 2021' (2021-01-30) đến ''nay'' (end=null); thân bài xác nhận trúng cử khóa XIII ngày 30/1/2021 và tái cử khóa XIV ngày 22/1/2026."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "785bdb7fb7742732b27f971d87c4f3657a698b0d2e2adc8a21d3c9a718d4e3ee",
+      "correct": true,
+      "reason": "Phiên bản 75701279 (trang 19729427, Q134588882 - Phạm Thế Tùng) khớp nguyên văn infobox 'Giám đốc Công an tỉnh Nghệ An', '22 tháng 4 năm 2021' (2021-04-22) đến '19 tháng 12 năm 2023' (2023-12-19); mục Sự nghiệp xác nhận đúng cả hai ngày bổ nhiệm 22/4/2021 và điều động sang Cục A03 ngày 19/12/2023."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "8146d613063b4b308e7c365a292e28ef19572e46ca73097f0561d80ad7a53c5e",
+      "correct": true,
+      "reason": "Phiên bản 75604589 (trang 7523485, Q49054951 - Đào Tuấn Anh) khớp nguyên văn infobox 'Tư lệnh Quân đoàn 34', '24 tháng 4 năm 2025' (2025-04-24) đến ''nay'' (end=null); thân bài xác nhận Quyết định số 133 ngày 24/4/2025 bổ nhiệm ông giữ chức Tư lệnh Quân đoàn 34."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "8a55bae08c0c3f7c453c203f482071fefc8b47c709f07b9ca47c23a134902189",
+      "correct": true,
+      "reason": "Phiên bản 75483397 (trang 19522759, Q109436183 - Võ Hùng Việt) khớp nguyên văn infobox 'Chủ tịch Hội đồng nhân dân tỉnh Tây Ninh', '20 tháng 6 năm 2011' (2011-06-20) đến '6 tháng 11 năm 2015' (2015-11-06); mục Sự nghiệp xác nhận bầu ngày 20/6/2011 và miễn nhiệm chiều 6/11/2015."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "9088c0e552c0406d15406a9506806d0b1a31ae6afde6a12ce9b497f34115b5f8",
+      "correct": true,
+      "reason": "Phiên bản 74593212 (trang 3709983, Q49054456 - Phạm Văn Cành) khớp nguyên văn infobox 'Chủ tịch Hội đồng nhân dân tỉnh Bình Dương', '11 tháng 11 năm 2013' (2013-11-11) đến '1 tháng 12 năm 2018' (2018-12-01); mục Sự nghiệp xác nhận bầu ngày 11/11/2013, tái cử 24/6/2016 và nghỉ hưu từ 1/12/2018."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "9c19cf59a02a8e98d5d2539fa025aaecf1805e98b8fa75b3d77f5c748a63e0c6",
+      "correct": true,
+      "reason": "Phiên bản 75561896 (trang 14762181, Q65171984 - Bùi Văn Quang) khớp nguyên văn infobox 'Phó Chủ tịch Ủy ban nhân dân tỉnh Phú Thọ', '3 tháng 11 năm 2015' (2015-11-03) đến '27 tháng 3 năm 2019' (2019-03-27); mục Sự nghiệp xác nhận bầu Phó Chủ tịch ngày 3/11/2015 và bầu làm Chủ tịch UBND tỉnh ngày 27/3/2019."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "ac68795d4cf50a5dc8bf7cd5a224bc9d58af33d1cd36ca4f648d0e45bca24240",
+      "correct": true,
+      "reason": "Phiên bản 75660444 (trang 2389689, Q16158368 - Phạm Minh Hạc) khớp nguyên văn infobox 'Thứ trưởng Bộ Giáo dục và Đào tạo', '1985' đến '1987' (đạt phạm vi >=1986); lưu ý tên lịch sử giai đoạn 1985–1987 là 'Bộ Giáo dục' trước khi hợp nhất thành 'Bộ Giáo dục và Đào tạo' nhưng ngay trong bài Wikipedia đã liên kết đồng nhất hai tên này."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "adeacf2a350dbb243bbbcb243e62e026d784f720f71c5aefb1c8a8efce5042f6",
+      "correct": true,
+      "reason": "Phiên bản 75799285 (trang 3708911, Q49054419 - Lê Thanh Quang) khớp nguyên văn infobox 'Chủ tịch Hội đồng nhân dân tỉnh Khánh Hòa', '15 tháng 7 năm 2009' (2009-07-15) đến '14 tháng 6 năm 2016' (2016-06-14); mục Sự nghiệp xác nhận bầu ngày 15/7/2009 và miễn nhiệm ngày 14/6/2016."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "be740d06d4dfcc4c1df1c9ad08baa3f5a0f46167545768d5e0b245c627dab85c",
+      "correct": true,
+      "reason": "Phiên bản 75799710 (trang 13470599, Q61129148 - Nguyễn Huy Tiến) khớp nguyên văn infobox 'Ủy viên Trung ương Đảng khóa XIV', '22 tháng 1 năm 2026' (2026-01-22) đến ''nay'' (end=null); mục Sự nghiệp xác nhận 'Ngày 22/1/2026... được bầu làm Ủy viên chính thức của Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa XIV'."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "c1b0caba5bdc579bcb38ab700d25a4565a7eb27379c89c8e185c7c617f8eb5b9",
+      "correct": false,
+      "reason": "Mốc bắt đầu '2008-02-01' (lấy từ lỗi gõ '1 tháng 2 năm 2008' trong infobox) bị chính mục Sự nghiệp của cùng phiên bản 75718814 bác bỏ 4 lần: 'Từ ngày 21 tháng 2 năm 2008, ông là Chủ tịch Viện Khoa học và Công nghệ Việt Nam' và ba lần bổ nhiệm lại (2013, 2018, 2023) đều ghi rõ 'tính từ ngày 21 tháng 2'."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "d183ab6ec1cd4c172ba74726e121879e7fc6ea13ef5cf4dfe5ae68a91304cba3",
+      "correct": false,
+      "reason": "Mốc kết thúc 29/09/2010 của nhiệm kỳ Bí thư Tỉnh ủy Cà Mau trong infobox mâu thuẫn với phần mở đầu của phiên bản 75521617, nơi ghi Nguyễn Tuấn Khanh giữ chính chức này đến tháng 10/2010."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "d6328d7db26fbdf0b071277d6a9ed87c9b660aeec7fe6bdc276735a9e3a348a4",
+      "correct": false,
+      "reason": "Mốc thời gian sai và mâu thuẫn nội tại trong phiên bản 75689963: mục Sự nghiệp ghi rõ 'Ngày 19 tháng 9 năm 2025, Ban Bí thư... chỉ định ông Bùi Văn Khắng giữ chức Phó Bí thư Tỉnh ủy Quảng Ninh' (còn '22 tháng 9 năm 2025' là ngày bầu Chủ tịch UBND tỉnh); đồng thời mốc kết thúc '2026-08-31' ('chức vụ kết thúc') gắn với phần infobox bị sửa sai lệch cho rằng Quảng Ninh thành 'thành phố Quảng Ninh' từ 1/9/2026, trái với chú thích ngay đầu bài về việc ông tái đắc cử Chủ tịch UBND tỉnh Quảng Ninh nhiệm kỳ 2026–2031."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "dd0edc5936e535b616245872823f72725715bb568b059e9311d9f8c90a539bf8",
+      "correct": false,
+      "reason": "Sai hoàn toàn cán bộ và cơ quan đích: Q19825407 (Doãn Lực) là chính trị gia Cộng hòa Nhân dân Trung Hoa; đoạn trích infobox ghi rõ 'Ủy viên [[Bộ Chính trị Đảng Cộng sản Trung Quốc khóa XX|Bộ Chính trị]]' nhưng cạnh gán nhầm vào 'Bộ Chính trị Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam'."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "e20430ee6c29f12e48a8c957f25597373856496fff8c9df11b0da0dc6385b3f8",
+      "correct": true,
+      "reason": "Phiên bản 75649129 (trang 55714, Q58170 - Phạm Gia Khiêm) khớp nguyên văn infobox 'Ủy viên Trung ương Đảng khóa VIII, IX, X', '1 tháng 7 năm 1996' (1996-07-01) đến '19 tháng 1 năm 2011' (2011-01-19); mục Sự nghiệp chính trị xác nhận trúng cử khóa VIII (7/1996), IX (2001), X (4/2006) và thôi khóa XI (1/2011)."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "e40ae278bf662853e9c1d4cce23a871d8cfa556842c8ce29913b269e9f84144d",
+      "correct": true,
+      "reason": "Phiên bản 75746948 (trang 1360629, Q10742772 - Bùi Hoàng Danh) khớp nguyên văn infobox 'Chánh án Tòa án nhân dân Thành phố Hồ Chí Minh', '22 tháng 10 năm 2003' (2003-10-22) đến '6 tháng 10 năm 2014' (2014-10-06); mục Tiểu sử xác nhận bổ nhiệm ngày 22/10/2003 và giữ tiếp đến nhiệm kỳ 2008–2014."
+    },
+    {
+      "kind": "GIU_CHUC_TAI",
+      "edge_id": "f451c2a2263c90d30b4b231d4caa77444a0e0a59f9e8ed1b80d24dfc1aa62ac3",
+      "correct": true,
+      "reason": "Phiên bản 75713279 (trang 19525561, Q109430244 - Lâm Minh Thành) khớp nguyên văn infobox 'Trưởng Ban Tổ chức Tỉnh ủy Kiên Giang', bắt đầu '19 tháng 6 năm 2018' (2018-06-19) và mục Sự nghiệp xác nhận cùng ngày; ô 'kết thúc 7' để trống và bài không nêu mốc kết thúc nên end=null phù hợp quy ước giá trị tùy chọn chưa rõ."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "0706f84be150fb794458bad04824dd4effebaf8d76cd698dfabb9bbb272f4d09",
+      "correct": true,
+      "reason": "Phiên bản 75633557 (trang 3307080, Lâm Thị Phương Thanh, Q24958382) khớp nguyên văn đoạn trích infobox giữ chức Thứ trưởng Thường trực Bộ Văn hóa, Thể thao và Du lịch từ 31/12/2025, tiền nhiệm là Lê Hải Bình (Q16480025); phiên bản 75608080 xác nhận Lê Hải Bình giữ cùng chức vụ đến 31/12/2025 và ghi kế nhiệm là Lâm Thị Phương Thanh."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "0b8de756b5175dffeb49259dd7ae9c4c00a7a62b8e500aa7a9d8f01a63c517de",
+      "correct": true,
+      "reason": "Phiên bản 75680826 (trang 19855883, Bùi Quang Thanh, Q132831024) khớp nguyên văn đoạn trích infobox giữ chức Chánh Thanh tra Bộ Công an từ 12/06/2025, tiền nhiệm là Trần Đức Tuấn (Q86012489); phiên bản 75709904 xác nhận Trần Đức Tuấn giữ cùng chức vụ từ 01/01/2020 đến 12/06/2025 và ghi kế nhiệm là Bùi Quang Thanh."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "166b2ffdfb88b9b3f3deb26c4a1af743484710c01caffcfcc902070d40e1b8af",
+      "correct": true,
+      "reason": "Phiên bản 75681984 (trang 1464675, Mai Thế Dương, Q10789974) khớp nguyên văn đoạn trích infobox giữ chức Phó Chủ nhiệm Thường trực Ủy ban Kiểm tra Trung ương từ 03/08/2011, tiền nhiệm là Phạm Thị Hải Chuyền (Q10807019); phiên bản 75637482 xác nhận Phạm Thị Hải Chuyền giữ cùng chức vụ từ 25/07/2007 đến 03/08/2011 và ghi kế nhiệm là Mai Thế Dương."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "3da7c74f0f9db2c9953c31d7ef0d77adce0014a95cb5778196d068dd7713956c",
+      "correct": true,
+      "reason": "Phiên bản 75648035 (trang 19919954, Đoàn Thị Hậu, Q138333134) khớp nguyên văn đoạn trích infobox giữ chức Chủ tịch Hội đồng nhân dân tỉnh Lạng Sơn từ 29/06/2021, tiền nhiệm là Hoàng Văn Nghiệm (Q61129021); phiên bản 75747525 xác nhận Hoàng Văn Nghiệm giữ cùng chức vụ từ 30/06/2016 đến 29/06/2021 và ghi kế nhiệm là Đoàn Thị Hậu."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "4215c338691035def08571de89e84b6efc1c66ae895618182641adfa3715fe06",
+      "correct": true,
+      "reason": "Phiên bản 75610977 (trang 1761601, Hoàng Dân Mạc, Q16157188) khớp nguyên văn đoạn trích infobox giữ chức Bí thư Tỉnh ủy Phú Thọ từ 03/04/2013, tiền nhiệm là Nguyễn Doãn Khánh (Q10799057); phiên bản 74828871 xác nhận Nguyễn Doãn Khánh giữ cùng chức vụ từ 28/10/2010 đến 03/04/2013 và ghi kế nhiệm là Hoàng Dân Mạc."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "43bf266c148e3cbb3fceb9d91b26eb06e9e467cd959fba372da57ec91f2a7305",
+      "correct": true,
+      "reason": "Phiên bản 74871387 (trang 62959, Lê Đức Bình, Q10787993) khớp nguyên văn đoạn trích infobox giữ chức Trưởng ban Nội chính Trung ương từ 10/09/1991, tiền nhiệm là Trần Quốc Hương (Q10829454); phiên bản 75792353 xác nhận Trần Quốc Hương giữ cùng chức vụ từ 18/12/1986 đến 10/09/1991 và ghi kế nhiệm là Lê Đức Bình."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "499bc08325975bd47dc2864709b32c87dd4177f0a418bee9e196f1ca0e379d7a",
+      "correct": true,
+      "reason": "Phiên bản 75305485 (trang 3190348, Huỳnh Đức Thơ, Q20025805) khớp nguyên văn đoạn trích infobox giữ chức Chủ tịch UBND thành phố Đà Nẵng từ 26/01/2015, tiền nhiệm là Văn Hữu Chiến (Q49054685); phiên bản 75792749 xác nhận Văn Hữu Chiến giữ cùng chức vụ từ 03/10/2011 đến 26/01/2015 và ghi kế nhiệm là Huỳnh Đức Thơ."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "4d3a12ab459ac7040726e8f68fb42ce481d25d7e31a571a925dad64a677f2c22",
+      "correct": true,
+      "reason": "Phiên bản 75729937 (trang 24330, Lê Khả Phiêu, Q949408) khớp nguyên văn đoạn trích infobox giữ chức Chủ nhiệm Tổng cục Chính trị Quân đội nhân dân Việt Nam từ 30/09/1991, tiền nhiệm là Nguyễn Quyết (Q10799427); phiên bản 75790533 xác nhận Nguyễn Quyết giữ cùng chức vụ từ 16/02/1987 đến 30/09/1991 và ghi kế nhiệm là Lê Khả Phiêu."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "641b3801b312389a888f335a7650b95040eb475ddf9be2286ea0516edb86d517",
+      "correct": true,
+      "reason": "Phiên bản 75790863 (trang 19547607, Phạm Gia Túc, Q105149971) khớp nguyên văn đoạn trích infobox giữ chức Phó Bí thư Thường trực Đảng ủy Chính phủ từ 08/04/2026, tiền nhiệm là Nguyễn Hòa Bình (Q10799132); phiên bản 75795247 xác nhận Nguyễn Hòa Bình giữ cùng chức vụ từ 24/01/2025 đến 08/04/2026 và ghi kế nhiệm là Phạm Gia Túc."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "68ad59a71f2f7dcf48feee3ac48a01636ababfe413bb8df2cc776d7b55ea8fc9",
+      "correct": true,
+      "reason": "Phiên bản 75521028 (trang 1463218, Lê Diễn, Q10787606) khớp nguyên văn đoạn trích infobox giữ chức Chủ tịch HĐND tỉnh Đắk Nông từ 01/07/2016, tiền nhiệm là Điểu K'Ré (Q10840217); phiên bản 75807572 xác nhận Điểu K'Ré giữ cùng chức vụ từ 17/06/2011 đến 01/07/2016 và ghi kế nhiệm là Lê Diễn."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "69567fa687435f43cc475cb8f87c8ced0ecc56bdf87b4e73ef98085034bff25a",
+      "correct": true,
+      "reason": "Phiên bản 75748294 (trang 3281060, Nguyễn Văn Hùng sinh 1961, Q25417952) khớp nguyên văn đoạn trích infobox giữ chức Bí thư Tỉnh ủy Quảng Trị từ 23/09/2015, tiền nhiệm là Lê Hữu Phúc (Q109436180); phiên bản 75633286 xác nhận Lê Hữu Phúc giữ cùng chức vụ từ 01/04/2009 đến 23/09/2015 và ghi kế nhiệm là Nguyễn Văn Hùng (Quảng Trị)."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "7266b13dba830526250d14a13b805b4013424863dfa1dd0b2d27c1f72cdd1a8d",
+      "correct": true,
+      "reason": "Phiên bản 75823029 (trang 46636, Nguyễn Phú Trọng, Q318458) khớp nguyên văn đoạn trích infobox giữ chức Tổng Bí thư Ban Chấp hành Trung ương ĐCSVN từ 19/01/2011, tiền nhiệm là Nông Đức Mạnh (Q369596); phiên bản 75497751 xác nhận Nông Đức Mạnh giữ cùng chức vụ từ 22/04/2001 đến 19/01/2011 và ghi kế nhiệm là Nguyễn Phú Trọng."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "76fbfc9f2dce54646e3b72d4684e36420ce367e79491611b65bbb893d1fdfe00",
+      "correct": true,
+      "reason": "Phiên bản 75729944 (trang 28067, Nguyễn Mạnh Cầm, Q10799296) khớp nguyên văn đoạn trích infobox giữ chức Bộ trưởng Bộ Ngoại giao từ 09/08/1991, tiền nhiệm là Nguyễn Cơ Thạch (Q10799024); phiên bản 75281352 xác nhận Nguyễn Cơ Thạch giữ cùng chức vụ từ 07/02/1980 đến 09/08/1991 và ghi kế nhiệm là Nguyễn Mạnh Cầm."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "7a6faffd428ac2e610a8c75cb55184d4dc689b6fba4dfe65d4a5d12d1061ae43",
+      "correct": true,
+      "reason": "Phiên bản 75790501 (trang 19510792, Nguyễn Hồ Hải, Q109441623) khớp nguyên văn đoạn trích infobox giữ chức Trưởng ban Tổ chức Thành ủy TP.HCM từ 11/04/2019, tiền nhiệm là Nguyễn Thị Lệ (Q65172108); phiên bản 75409257 xác nhận Nguyễn Thị Lệ giữ cùng chức vụ từ 01/04/2018 đến 11/04/2019 và ghi kế nhiệm là Nguyễn Hồ Hải."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "82301fc752d9f6a792ad5bee40bce58a37fa461e6845aaea35d0614e2a6a831f",
+      "correct": true,
+      "reason": "Phiên bản 74696247 (trang 3340043, Phan Việt Cường, Q24958697) khớp nguyên văn đoạn trích infobox giữ chức Chủ tịch HĐND tỉnh Quảng Nam từ 10/07/2019, tiền nhiệm là Nguyễn Ngọc Quang (Q24957852); phiên bản 75044022 xác nhận Nguyễn Ngọc Quang giữ cùng chức vụ từ 11/07/2014 đến 10/07/2019 và ghi kế nhiệm là Phan Việt Cường."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "8c1a2f5d7b627bd6a80b126ed2c280712237fbc8dbee4af2f80c722c8622fb90",
+      "correct": true,
+      "reason": "Phiên bản 75796812 (trang 13954206, Trần Đại Quang, Q7833292) khớp nguyên văn đoạn trích infobox giữ chức Bộ trưởng Bộ Công an từ 03/08/2011, tiền nhiệm là Lê Hồng Anh (Q6507069); phiên bản 75747752 xác nhận Lê Hồng Anh giữ cùng chức vụ từ 28/01/2002 đến 03/08/2011 và ghi kế nhiệm là Trần Đại Quang."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "940f57240c56fcbb9bbffd0452def0f10b4a6c236b7a947fb48e0e4663f4cc4d",
+      "correct": true,
+      "reason": "Phiên bản 75792861 (trang 475335, Vũ Đức Đam, Q10833975) khớp nguyên văn đoạn trích infobox giữ chức Bộ trưởng, Chủ nhiệm Văn phòng Chính phủ từ 03/08/2011, tiền nhiệm là Nguyễn Xuân Phúc (Q10800073); phiên bản 75806053 xác nhận Nguyễn Xuân Phúc giữ cùng chức vụ từ 02/08/2007 đến 03/08/2011 và ghi kế nhiệm là Vũ Đức Đam."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "96a1fa84d5f6c896ef2fc76f30fdbe4201af8d28f88bdb57b732cb722c8eac4e",
+      "correct": true,
+      "reason": "Phiên bản 75675936 (trang 3710613, Nguyễn Văn Quang Hòa Bình, Q49054467) khớp nguyên văn đoạn trích infobox giữ chức Chủ tịch UBND tỉnh Hòa Bình từ 15/04/2014, tiền nhiệm là Bùi Văn Tỉnh (Q10742866); phiên bản 75302748 xác nhận Bùi Văn Tỉnh giữ cùng chức vụ từ 12/2005 đến 15/04/2014 và ghi kế nhiệm là Nguyễn Văn Quang (Hòa Bình)."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "993671f94648e6e6924aaac59c8879ae0eef4468c4813d2132f085fa58e26ddd",
+      "correct": true,
+      "reason": "Phiên bản 75501221 (trang 3700536, Ngô Ngọc Tuấn, Q30922127) khớp nguyên văn đoạn trích infobox giữ chức Chủ tịch HĐND tỉnh Yên Bái từ 30/06/2016, tiền nhiệm là Dương Văn Thống (Q30921956); phiên bản 75123978 xác nhận Dương Văn Thống giữ cùng chức vụ từ 19/12/2011 đến 30/06/2016 và ghi kế nhiệm là Ngô Ngọc Tuấn."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "9db3ca17a520dd25f54161a8a9693209819ea6fa7d5e11619d436aca693586ee",
+      "correct": true,
+      "reason": "Phiên bản 75409867 (trang 3709922, Nguyễn Văn Dương, Q49054454) khớp nguyên văn đoạn trích infobox giữ chức Chủ tịch UBND tỉnh Đồng Tháp từ 03/07/2014, tiền nhiệm là Lê Minh Hoan (Q16157439); phiên bản 75822824 xác nhận Lê Minh Hoan giữ cùng chức vụ từ 19/11/2010 đến 03/07/2014 và ghi kế nhiệm là Nguyễn Văn Dương."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "a6c83f13f6f2ed5200d266b647a1d95c4c0b16cb66269c1c8f6af3c0b480608b",
+      "correct": true,
+      "reason": "Phiên bản 75748081 (trang 55271, Ngô Văn Dụ, Q7022460) khớp nguyên văn đoạn trích infobox giữ chức Chủ nhiệm Ủy ban Kiểm tra Trung ương từ 19/01/2011, tiền nhiệm là Nguyễn Văn Chi sinh năm 1945 (Q10799877); phiên bản 75532226 xác nhận Nguyễn Văn Chi giữ cùng chức vụ từ 27/01/2003 đến 19/01/2011 và ghi kế nhiệm là Ngô Văn Dụ."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "a7dbd895e27494e6a6e914e19ee1bd376f42ac080861009d1e5cc7bb96803942",
+      "correct": true,
+      "reason": "Phiên bản 75653699 (trang 3700188, Ngô Thanh Danh, Q30922077) khớp nguyên văn đoạn trích infobox giữ chức Bí thư Tỉnh ủy Đắk Nông từ 16/10/2020, tiền nhiệm là Lê Diễn (Q10787606); phiên bản 75521028 xác nhận Lê Diễn giữ cùng chức vụ từ 25/09/2015 đến 16/10/2020 và ghi kế nhiệm là Ngô Thanh Danh."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "c1e44fdcaf23d03b2be6d3c2b26f5a77c21d0ae75941ea719755966184e1efb9",
+      "correct": true,
+      "reason": "Phiên bản 75822828 (trang 3704997, Lê Văn Thành sinh 1962, Q49054321) khớp nguyên văn đoạn trích infobox giữ chức Chủ tịch UBND thành phố Hải Phòng từ 08/12/2014, tiền nhiệm là Dương Anh Điền (Q10757548); phiên bản 75387202 xác nhận Dương Anh Điền giữ cùng chức vụ từ 09/12/2010 đến 08/12/2014 và ghi kế nhiệm là Lê Văn Thành (sinh 1962)."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "c37a668b602903077fddd66f5ceb13b1480c17cb1eca187296b03105c9886484",
+      "correct": true,
+      "reason": "Phiên bản 75494675 (trang 19608385, Trần Quốc Nam, Q107265355) khớp nguyên văn đoạn trích infobox giữ chức Chủ tịch UBND tỉnh Ninh Thuận từ 16/11/2020, tiền nhiệm là Lưu Xuân Vĩnh (Q49055210); phiên bản 75747912 xác nhận Lưu Xuân Vĩnh giữ cùng chức vụ từ 30/05/2014 đến 16/11/2020 và ghi kế nhiệm là Trần Quốc Nam."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "ce8304ce081f2773d9211a9056789ed70497119982d3aa525005fa5e7209ff4d",
+      "correct": true,
+      "reason": "Phiên bản 75729730 (trang 591013, Đinh Thế Huynh, Q5278305) khớp nguyên văn đoạn trích infobox giữ chức Thường trực Ban Bí thư Trung ương ĐCSVN từ 04/02/2016, tiền nhiệm là Lê Hồng Anh (Q6507069); phiên bản 75747752 xác nhận Lê Hồng Anh giữ cùng chức vụ từ 03/08/2011 đến 04/02/2016 và ghi kế nhiệm là Đinh Thế Huynh."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "d6d7dc8b155bba6c745ebc053830304fad671d4285cc725abcd81fcdd4057110",
+      "correct": true,
+      "reason": "Phiên bản 75715897 (trang 3699878, Đỗ Đức Duy, Q30921991) khớp nguyên văn đoạn trích infobox giữ chức Chủ tịch UBND tỉnh Yên Bái từ 08/02/2017, tiền nhiệm là Phạm Thị Thanh Trà (Q24958645); phiên bản 75790868 xác nhận Phạm Thị Thanh Trà giữ cùng chức vụ từ 20/04/2015 đến 08/02/2017 và ghi kế nhiệm là Đỗ Đức Duy."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "da4221b98dfc66226b38f073161bbab9f35b3e9caf85360d870e0af2808909d4",
+      "correct": true,
+      "reason": "Phiên bản 75501636 (trang 3698696, Cao Văn Trọng, Q30921865) khớp nguyên văn đoạn trích infobox giữ chức Chủ tịch UBND tỉnh Bến Tre từ 22/05/2015, tiền nhiệm là Võ Thành Hạo (Q16159034); phiên bản 75681903 xác nhận Võ Thành Hạo giữ cùng chức vụ từ 26/07/2013 đến 22/05/2015 và ghi kế nhiệm là Cao Văn Trọng."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "e92b1f7be4ea691dc7ec1588ec03c51471568c39f0a22a6b06dd007fdeeef438",
+      "correct": true,
+      "reason": "Phiên bản 75710258 (trang 13583096, Hồ Đình Trung, Q61130004) khớp nguyên văn đoạn trích infobox giữ chức Chánh án Tòa án nhân dân tỉnh Nghệ An từ 12/08/2015, tiền nhiệm là Phạm Văn Hà (Q10807062); phiên bản 74814492 và nội dung bài xác nhận Phạm Văn Hà giữ cùng chức vụ đến 12/08/2015 và ghi kế nhiệm là Hồ Đình Trung."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "f70b24271ace2a1b454d49828af107c5fe2ed4dc5b34f2ecb9f519bd0e661902",
+      "correct": true,
+      "reason": "Phiên bản 75747887 (trang 3707542, Lữ Văn Hùng, Q49054386) khớp nguyên văn đoạn trích infobox giữ chức Bí thư Tỉnh ủy Hậu Giang từ 30/12/2017, tiền nhiệm là Trần Công Chánh (Q24957842); phiên bản 75748857 xác nhận Trần Công Chánh giữ cùng chức vụ từ 04/10/2015 đến 30/12/2017 và ghi kế nhiệm là Lữ Văn Hùng."
+    },
+    {
+      "kind": "KE_NHIEM",
+      "edge_id": "fe56ec174525935e76c95f17246fb8c257eeebee3e362a9ba1e3172937e21b53",
+      "correct": true,
+      "reason": "Phiên bản 75302748 (trang 1463496, Bùi Văn Tỉnh, Q10742866) khớp nguyên văn đoạn trích infobox giữ chức Chủ tịch HĐND tỉnh Hòa Bình từ 15/04/2014, tiền nhiệm là Nguyễn Văn Quang (Q49054467); phiên bản 75675936 xác nhận Nguyễn Văn Quang (Hòa Bình) giữ cùng chức vụ từ 22/06/2011 đến 15/04/2014 và ghi kế nhiệm là Bùi Văn Tỉnh."
+    },
+    {
+      "kind": "KE_THUA_TO_CHUC",
+      "edge_id": "KE_THUA_TO_CHUC:noi-bo:bộ nông nghiệp và môi trường:noi-bo:bộ nông nghiệp và phát triển nông thôn",
+      "correct": true,
+      "reason": "Phiên bản 75549932 (bài Bộ Nông nghiệp và Phát triển nông thôn (Việt Nam)) xác nhận ngày 18/02/2025 (>=1986) Bộ này hợp nhất với Bộ Tài nguyên và Môi trường thành Bộ Nông nghiệp và Môi trường và kết thúc hoạt động; đúng hai đầu mút và chiều kế thừa từ Bộ mới đến tiền thân."
+    },
+    {
+      "kind": "KE_THUA_TO_CHUC",
+      "edge_id": "KE_THUA_TO_CHUC:noi-bo:bộ nông nghiệp và môi trường:noi-bo:bộ tài nguyên và môi trường",
+      "correct": true,
+      "reason": "Phiên bản 75550006 (bài Bộ Tài nguyên và Môi trường (Việt Nam)) xác nhận ngày 18/02/2025 (>=1986) Bộ này hợp nhất với Bộ Nông nghiệp và Phát triển nông thôn thành Bộ Nông nghiệp và Môi trường và kết thúc hoạt động; đúng hai đầu mút và chiều kế thừa từ Bộ mới đến tiền thân."
+    },
+    {
+      "kind": "KE_THUA_TO_CHUC",
+      "edge_id": "ban-to-chuc-tw-ke-thua-ban-bao-ve-ctnb-tw",
+      "correct": true,
+      "reason": "Phiên bản 75821780 (bài Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khóa X) ghi Ban Bảo vệ chính trị nội bộ Trung ương kết thúc nhiệm kỳ ngày 18/06/2007 (>=1986) kèm chú thích sáp nhập vào Ban Tổ chức Trung ương; đúng cơ quan tiếp nhận, tiền thân chấm dứt hoạt động và chiều kế thừa."
+    },
+    {
+      "kind": "KE_THUA_TO_CHUC",
+      "edge_id": "ban-tuyen-giao-dan-van-tw-ke-thua-ban-dan-van-tw",
+      "correct": true,
+      "reason": "Phiên bản 75748452 (bài Phạm Tất Thắng) xác nhận ngày 03/02/2025 (>=1986) Ban Dân vận Trung ương hợp nhất với Ban Tuyên giáo Trung ương thành Ban Tuyên giáo và Dân vận Trung ương (infobox ghi chức vụ tại Ban Dân vận Trung ương kết thúc ngày 03/02/2025); đúng hai đầu mút và chiều kế thừa."
+    },
+    {
+      "kind": "KE_THUA_TO_CHUC",
+      "edge_id": "ban-tuyen-giao-dan-van-tw-ke-thua-ban-tuyen-giao-tw",
+      "correct": true,
+      "reason": "Phiên bản 75748452 (bài Phạm Tất Thắng) xác nhận ngày 03/02/2025 (>=1986) Ban Tuyên giáo Trung ương hợp nhất với Ban Dân vận Trung ương thành Ban Tuyên giáo và Dân vận Trung ương (infobox xác nhận đến 01/08/2026 mới tái lập); đúng hai đầu mút và chiều kế thừa."
+    },
+    {
+      "kind": "KE_THUA_TO_CHUC",
+      "edge_id": "bo-cong-thuong-ke-thua-bo-cong-nghiep",
+      "correct": true,
+      "reason": "Phiên bản 75792961 (bài Vũ Huy Hoàng) xác nhận tháng 08/2007 (>=1986) sáp nhập hai Bộ Công nghiệp và Bộ Thương mại thành Bộ Công Thương; hai Bộ tiền thân chấm dứt tồn tại độc lập, đúng hai đầu mút và chiều kế thừa từ Bộ Công Thương đến Bộ Công nghiệp."
+    },
+    {
+      "kind": "KE_THUA_TO_CHUC",
+      "edge_id": "bo-cong-thuong-ke-thua-bo-thuong-mai",
+      "correct": true,
+      "reason": "Phiên bản 75792961 (bài Vũ Huy Hoàng) xác nhận tháng 08/2007 (>=1986) sáp nhập hai Bộ Công nghiệp và Bộ Thương mại thành Bộ Công Thương; hai Bộ tiền thân chấm dứt tồn tại độc lập, đúng hai đầu mút và chiều kế thừa từ Bộ Công Thương đến Bộ Thương mại."
+    },
+    {
+      "kind": "KE_THUA_TO_CHUC",
+      "edge_id": "bo-nncntp-ke-thua-bo-luong-thuc",
+      "correct": true,
+      "reason": "Phiên bản 75036635 (bài Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn (Việt Nam)) ghi năm 1987 (>=1986) Bộ Lương thực hợp nhất với Bộ Nông nghiệp và Bộ Công nghiệp thực phẩm thành Bộ Nông nghiệp và Công nghiệp thực phẩm (nhiệm kỳ Bộ trưởng Bộ Lương thực kết thúc ngày 16/02/1987); đúng hai đầu mút và chiều kế thừa."
+    },
+    {
+      "kind": "KE_THUA_TO_CHUC",
+      "edge_id": "bo-nncntp-ke-thua-bo-nong-nghiep",
+      "correct": true,
+      "reason": "Phiên bản 75036635 (bài Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn (Việt Nam)) ghi năm 1987 (>=1986) Bộ Nông nghiệp hợp nhất với Bộ Lương thực và Bộ Công nghiệp thực phẩm thành Bộ Nông nghiệp và Công nghiệp thực phẩm (nhiệm kỳ cuối kết thúc ngày 16/02/1987); đúng hai đầu mút và chiều kế thừa."
+    },
+    {
+      "kind": "KE_THUA_TO_CHUC",
+      "edge_id": "bo-nnptnt-ke-thua-bo-lam-nghiep",
+      "correct": true,
+      "reason": "Phiên bản 75036635 (bài Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn (Việt Nam)) ghi năm 1995 (>=1986) Bộ Lâm nghiệp hợp nhất với Bộ Nông nghiệp và Công nghiệp thực phẩm và Bộ Thủy lợi thành Bộ Nông nghiệp và Phát triển nông thôn (nhiệm kỳ cuối kết thúc ngày 21/10/1995); đúng hai đầu mút và chiều kế thừa."
+    },
+    {
+      "kind": "KE_THUA_TO_CHUC",
+      "edge_id": "bo-nnptnt-ke-thua-bo-nncntp",
+      "correct": true,
+      "reason": "Phiên bản 75036635 (bài Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn (Việt Nam)) ghi năm 1995 (>=1986) Bộ Nông nghiệp và Công nghiệp thực phẩm hợp nhất với Bộ Lâm nghiệp và Bộ Thủy lợi thành Bộ Nông nghiệp và Phát triển nông thôn (nhiệm kỳ kết thúc ngày 21/10/1995); đúng hai đầu mút và chiều kế thừa."
+    },
+    {
+      "kind": "KE_THUA_TO_CHUC",
+      "edge_id": "bo-nnptnt-ke-thua-bo-thuy-loi",
+      "correct": true,
+      "reason": "Phiên bản 75036635 (bài Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn (Việt Nam)) ghi năm 1995 (>=1986) Bộ Thủy lợi hợp nhất với Bộ Nông nghiệp và Công nghiệp thực phẩm và Bộ Lâm nghiệp thành Bộ Nông nghiệp và Phát triển nông thôn (nhiệm kỳ cuối kết thúc ngày 21/10/1995); đúng hai đầu mút và chiều kế thừa."
+    },
+    {
+      "kind": "KE_THUA_TO_CHUC",
+      "edge_id": "bo-nnptnt-ke-thua-bo-thuy-san",
+      "correct": true,
+      "reason": "Phiên bản 75036635 (bài Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn (Việt Nam)) ghi năm 2007 (>=1986) Bộ Thủy sản sáp nhập vào Bộ Nông nghiệp và Phát triển nông thôn (nhiệm kỳ cuối kết thúc ngày 31/07/2007); đúng hai đầu mút và chiều kế thừa."
+    },
+    {
+      "kind": "MIEN_NHIEM",
+      "edge_id": "00784adca5c2caaa8cd45a78772593873391ad84df20602f39461dc9f0b3d3f6",
+      "correct": true,
+      "reason": "Phiên bản 75747775 bài Lê Minh Khái (Q24957821) có nguyên văn xác nhận ngày 7/4/2021 ông (Lê Minh Khái theo ngữ cảnh tiểu sử) được Quốc hội Việt Nam khóa XIV (Q1765001, phân biệt với người đề nghị là Thủ tướng Phạm Minh Chính) miễn nhiệm chức Tổng Thanh tra Chính phủ; có từ khóa miễn nhiệm rõ ràng, đúng chiều và mốc 2021-04-07 (>=1986)."
+    },
+    {
+      "kind": "MIEN_NHIEM",
+      "edge_id": "239c691de7ffafa960344a0ca96ed09912f3bb4e565bacc9f2255cc5c821620e",
+      "correct": true,
+      "reason": "Phiên bản 75628034 bài Lê Vĩnh Tân (Q10787955) có nguyên văn xác nhận ngày 07/4/2021, được Quốc hội phê chuẩn và theo đề nghị của Thủ tướng Phạm Minh Chính, Chủ tịch nước miễn nhiệm (ông Lê Vĩnh Tân theo ngữ cảnh liền trước và hộp thông tin) chức danh Bộ trưởng Bộ Nội vụ; phân biệt đúng chủ thể miễn nhiệm với Quốc hội phê chuẩn và Thủ tướng đề nghị, đúng mốc 2021-04-07 (>=1986)."
+    },
+    {
+      "kind": "MIEN_NHIEM",
+      "edge_id": "243912775d529762dc176876db49d2deb4962a85b45dc9d942beedafe4f04d15",
+      "correct": true,
+      "reason": "Phiên bản 74287250 bài Hoàng Trọng Hải (Q65174999) có nguyên văn xác nhận ngày 11/12/2014 Hội đồng nhân dân tỉnh Đắk Lắk miễn nhiệm chức Chủ tịch Ủy ban nhân dân tỉnh Đắk Lắk của ông Hoàng Trọng Hải; có từ khóa miễn nhiệm rõ ràng, đúng chiều cơ quan cấp tỉnh -> cán bộ và mốc 2014-12-11 (>=1986)."
+    },
+    {
+      "kind": "MIEN_NHIEM",
+      "edge_id": "3fc0acc3ca541c3f2271b2cd73ceaeba8868fee1dd3f084d6c3341b7e839f49c",
+      "correct": true,
+      "reason": "Phiên bản 75639506 bài Tòng Thị Phóng (Q7820947) có nguyên văn xác nhận ngày 31/3/2021 Quốc hội (Q1765001) biểu quyết thông qua Nghị quyết miễn nhiệm Phó Chủ tịch Quốc hội đối với bà Tòng Thị Phóng; có từ khóa miễn nhiệm rõ ràng, đúng chức vụ ghi trong nghị quyết và mốc 2021-03-31 (>=1986)."
+    },
+    {
+      "kind": "MIEN_NHIEM",
+      "edge_id": "70f66a038a02bbd3bf29b8b485163311f21bae1eb87f7ee69fac3765fe043b1b",
+      "correct": true,
+      "reason": "Phiên bản 75715870 bài Lê Thành Long (Q24958947) có nguyên văn xác nhận ngày 26/8/2024 ông (Lê Thành Long theo ngữ cảnh tiểu sử) được Quốc hội Việt Nam khóa XV (Q1765001, phân biệt với người đề nghị là Thủ tướng Phạm Minh Chính) miễn nhiệm chức vụ Bộ trưởng Bộ Tư pháp; có từ khóa miễn nhiệm rõ ràng, đúng chiều và mốc 2024-08-26 (>=1986)."
+    },
+    {
+      "kind": "MIEN_NHIEM",
+      "edge_id": "bfe474199ab8c535a05fa68b1949366cbb40e6bb759cc5cfddc1bb44de998ced",
+      "correct": true,
+      "reason": "Phiên bản 75747887 bài Lữ Văn Hùng (Q49054386) có nguyên văn xác nhận ngày 17/4/2018 Lữ Văn Hùng được Hội đồng nhân dân tỉnh Hậu Giang miễn nhiệm chức danh Chủ tịch Ủy ban nhân dân tỉnh Hậu Giang (tách biệt với quyết định phê chuẩn miễn nhiệm của Thủ tướng ngày 7/5/2018); đúng chiều, chức vụ và mốc 2018-04-17 (>=1986)."
+    },
+    {
+      "kind": "MIEN_NHIEM",
+      "edge_id": "d28bb0fe02cfa68c03caad633b50bf844b611dcbc6360162ba344f172b9a29cd",
+      "correct": true,
+      "reason": "Phiên bản 75708409 bài Trần Tiến Hưng (Q86012468) có nguyên văn xác nhận ngày 16/4/2021 HĐND tỉnh Hà Tĩnh bỏ phiếu thống nhất miễn nhiệm chức vụ Chủ tịch UBND tỉnh Hà Tĩnh đối với ông Trần Tiến Hưng (tách biệt với quyết định phê chuẩn của Thủ tướng ngày 22/4/2021); đúng chiều, chức vụ và mốc 2021-04-16 (>=1986)."
+    },
+    {
+      "kind": "MIEN_NHIEM",
+      "edge_id": "daafc9dba8cb6eff84beaa63797e437e9f6f73347d32243e801dc0c12b0c9315",
+      "correct": true,
+      "reason": "Phiên bản 75636867 bài Lê Quang Huy (Q10787782) có nguyên văn xác nhận ngày 24/10/2025 Quốc hội (Q1765001) biểu quyết thông qua Nghị quyết miễn nhiệm chức vụ Chủ nhiệm Ủy ban Khoa học, Công nghệ và Môi trường của Quốc hội khóa XV (đối tượng là ông Lê Quang Huy theo đoạn ngay trước đó về việc ông xin nghỉ công tác và hộp thông tin); đúng chiều, chức vụ và mốc 2025-10-24 (>=1986)."
+    },
+    {
+      "kind": "MIEN_NHIEM",
+      "edge_id": "ea5a03e3caf0f5b5a112ca18e69eaddf3c17b2c9fe8415bf464dfea016b237e8",
+      "correct": true,
+      "reason": "Phiên bản 75748497 bài Phan Văn Sáu (Q24956888) có nguyên văn xác nhận chiều 26/10/2017 Chủ tịch nước Trần Đại Quang ký quyết định số 2183/QĐ-CTN miễn nhiệm ông (Phan Văn Sáu theo ngữ cảnh tiểu sử và hộp thông tin) khỏi chức vụ Tổng Thanh tra Chính phủ, tách biệt với việc Quốc hội đồng ý ngày 25/10/2017; đúng chiều và mốc 2017-10-26 (>=1986)."
+    },
+    {
+      "kind": "PHE_CHUAN",
+      "edge_id": "174fbfeb8ffd495b781224f5f4865c72df59ff920e43a74df1e8ca96d448e8c1",
+      "correct": true,
+      "reason": "Phiên bản 74960324 bài Trần Thị Diệu Thúy (Q10829504) có nguyên văn xác nhận ngày 15/6/2024 Thủ tướng Chính phủ phê chuẩn kết quả bầu chức vụ Phó Chủ tịch Ủy ban nhân dân Thành phố Hồ Chí Minh đối với bà (Trần Thị Diệu Thúy theo ngữ cảnh tiểu sử), tách biệt với hành vi bầu của HĐND TP.HCM ngày 19/5/2024; đúng chiều, loại PHE_CHUAN và mốc 2024-06-15 (>=1986)."
+    },
+    {
+      "kind": "PHE_CHUAN",
+      "edge_id": "79abde76a49c656a1c402d411c1a4d6bf7b8a8f2ecfac53c18bd4290d0d0f08e",
+      "correct": true,
+      "reason": "Phiên bản 75799214 bài Lâm Văn Đoan (Q116205526) có nguyên văn xác nhận ngày 20/3/2025 Ủy ban Thường vụ Quốc hội phê chuẩn kết quả bầu ông (Lâm Văn Đoan theo ngữ cảnh tiểu sử) giữ chức Trưởng Đoàn Đại biểu Quốc hội khóa XV tỉnh Lâm Đồng; đúng chiều, loại PHE_CHUAN, chức vụ và mốc 2025-03-20 (>=1986)."
+    },
+    {
+      "kind": "PHE_CHUAN",
+      "edge_id": "820881944a68b487604ca283e345b2d57a57c7e098cb85013d61becec0546094",
+      "correct": true,
+      "reason": "Phiên bản 75746963 bài Bùi Thanh Sơn (Q30921853) có nguyên văn xác nhận ngày 26/8/2024 Quốc hội Khóa XV (Q1765001, phân biệt với người đề nghị là Thủ tướng Phạm Minh Chính) phê chuẩn bổ nhiệm ông Bùi Thanh Sơn giữ chức Phó Thủ tướng Chính phủ; phân biệt đúng phê chuẩn với bổ nhiệm, đúng chiều và mốc 2024-08-26 (>=1986)."
+    },
+    {
+      "kind": "PHE_CHUAN",
+      "edge_id": "8f1d64ad871ce4a935a2a679b1db4cecf536ba59696b365a9d4879b18bfef867",
+      "correct": true,
+      "reason": "Phiên bản 75747548 bài Hồ Đức Phớc (Q16157242) có nguyên văn xác nhận ngày 26/8/2024 Quốc hội (Q1765001, phân biệt với người đề nghị là Thủ tướng Phạm Minh Chính) phê chuẩn bổ nhiệm ông Hồ Đức Phớc giữ chức Phó Thủ tướng Chính phủ; đúng loại PHE_CHUAN, chiều, chức vụ và mốc 2024-08-26 (>=1986)."
+    },
+    {
+      "kind": "PHE_CHUAN",
+      "edge_id": "940d719c41382dc4edfcc0c1cd3b0687c82e7ee418febd0f6605c6eade09512a",
+      "correct": true,
+      "reason": "Phiên bản 74874501 bài Hoàng Xuân Ánh (Q49054560) có nguyên văn xác nhận ngày 9/6/2015 Thủ tướng Nguyễn Tấn Dũng (Thủ tướng Chính phủ) phê chuẩn việc bầu bổ sung chức vụ Chủ tịch Ủy ban nhân dân tỉnh Cao Bằng đối với ông Hoàng Xuân Ánh, tách biệt với hành vi bầu của HĐND tỉnh ngày 27/5/2015; đúng chiều và mốc 2015-06-09 (>=1986)."
+    },
+    {
+      "kind": "PHE_CHUAN",
+      "edge_id": "c47fc7fe4db957fd8cfcb9aa72e32af871ff7c07fcebbb69e1535323bbc9feb4",
+      "correct": true,
+      "reason": "Phiên bản 75747894 bài Lương Tam Quang (Q49056049) có nguyên văn xác nhận chiều 6/6/2024 Quốc hội (Q1765001, phân biệt với người đề nghị là Thủ tướng Phạm Minh Chính) thông qua Nghị quyết phê chuẩn đề nghị bổ nhiệm ông Lương Tam Quang làm Bộ trưởng Bộ Công an; phân biệt đúng phê chuẩn với bổ nhiệm, đúng chiều và mốc 2024-06-06 (>=1986)."
+    },
+    {
+      "kind": "PHE_CHUAN",
+      "edge_id": "ebe61b89d0e79839a855305ec0067b7fbdeda63c4d9e64b63b6320bb780dcd16",
+      "correct": true,
+      "reason": "Phiên bản 75390321 bài Bùi Văn Khánh (Q86005236) có nguyên văn xác nhận ngày 5/8/2019 Thủ tướng Nguyễn Xuân Phúc (Thủ tướng Chính phủ) phê chuẩn chức vụ Chủ tịch Ủy ban nhân dân tỉnh Hòa Bình đối với ông Bùi Văn Khánh (Quyết định 968/QĐ-TTg), tách biệt với việc bầu của HĐND tỉnh tháng 7/2019; đúng chiều và mốc 2019-08-05 (>=1986)."
+    },
+    {
+      "kind": "TRUC_THUOC",
+      "edge_id": "TRUC_THUOC:noi-bo:bộ công an:noi-bo:chính phủ việt nam",
+      "correct": true,
+      "reason": "Phiên bản 75746924 (bài Bộ Công an (Việt Nam)) khẳng định nguyên văn Bộ Công an là cơ quan công quyền trực thuộc Chính phủ Việt Nam; ngữ cảnh bài và infobox (đang hoạt động, dẫn Luật Công an nhân dân 2018 sửa đổi 2023) xác nhận hiệu lực sau năm 1986, đúng chiều từ cơ quan trực thuộc đến cấp trên."
+    },
+    {
+      "kind": "TRUC_THUOC",
+      "edge_id": "TRUC_THUOC:noi-bo:bộ quốc phòng:noi-bo:chính phủ việt nam",
+      "correct": true,
+      "reason": "Phiên bản 75789731 (bài Bộ Quốc phòng (Việt Nam)) khẳng định nguyên văn Bộ Quốc phòng là cơ quan trực thuộc Chính phủ Việt Nam (infobox ghi 'bộ phận của = Chính phủ Việt Nam', đang hoạt động, dẫn Luật Quốc phòng 2018); xác nhận hiệu lực sau năm 1986 và đúng chiều từ cơ quan trực thuộc đến cấp trên."
+    }
+  ]
+}

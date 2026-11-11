@@ -1,0 +1,33 @@
+{
+  "cutoff": "2026-11-25T00:00:00Z",
+  "pages": [
+    {
+      "title": "Nguyễn Văn Linh",
+      "offices": [
+        {
+          "office": "[[Tập tin:Communist_Party_of_Vietnam_flag_logo.svg|22px]]<br/>[[Tổng Bí thư Đảng Cộng sản Việt Nam|Tổng Bí thư]] [[Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam]]",
+          "role": "Tổng Bí thư",
+          "agency_id": "Q5060621",
+          "agency": "Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam"
+        }
+      ]
+    },
+    {
+      "title": "Trường Chinh",
+      "offices": [
+        {
+          "office": "[[Tập tin:Communist_Party_of_Vietnam_flag_logo.svg|22px]]<br/>[[Tổng Bí thư Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam]]",
+          "role": "Tổng Bí thư",
+          "agency_id": "Q5060621",
+          "agency": "Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam"
+        },
+        {
+          "office": "[[Tập tin:Emblem_of_Vietnam.svg|22px]]<br/>[[Chủ tịch Quốc hội Việt Nam]]",
+          "role": "Chủ tịch",
+          "agency_id": "Q1765001",
+          "agency": "Quốc hội Việt Nam"
+        }
+      ]
+    }
+  ]
+}

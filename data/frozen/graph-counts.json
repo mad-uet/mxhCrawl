@@ -1,0 +1,53 @@
+{
+  "snapshot": "574973273e89df1612a537a778ec2c502b27293addd3a180aea7498cb3dc3118",
+  "person_count": 1513,
+  "agency_count": 515,
+  "unclassified_agency_count": 0,
+  "node_count": 2028,
+  "edge_count": 65711,
+  "relationships": [
+    {
+      "kind": "GIU_CHUC_TAI",
+      "count": 2988
+    },
+    {
+      "kind": "KE_NHIEM",
+      "count": 371
+    },
+    {
+      "kind": "CUNG_BAN_LANH_DAO_NHIEM_KY",
+      "count": 62294
+    },
+    {
+      "kind": "CHUYEN_CONG_TAC",
+      "count": 13
+    },
+    {
+      "kind": "TRUC_THUOC",
+      "count": 2
+    },
+    {
+      "kind": "KE_THUA_TO_CHUC",
+      "count": 13
+    },
+    {
+      "kind": "BO_NHIEM",
+      "count": 7
+    },
+    {
+      "kind": "BAU",
+      "count": 7
+    },
+    {
+      "kind": "PHE_CHUAN",
+      "count": 7
+    },
+    {
+      "kind": "MIEN_NHIEM",
+      "count": 9
+    }
+  ],
+  "meets_node_minimum": true,
+  "meets_edge_minimum": true,
+  "has_all_relationship_types": true
+}
